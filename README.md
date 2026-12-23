@@ -15,6 +15,12 @@
   <img src="https://img.shields.io/badge/Platform-Android%20Root-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Platform" />
 </p>
 
+<p>
+  <a href="https://www.coolapk.com/u/2890594">
+    <img src="https://img.shields.io/badge/%E9%85%B7%E5%AE%89-%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-11ab60?style=flat-square" alt="酷安个人主页" />
+  </a>
+</p>
+
 </div>
 
 ---
@@ -68,7 +74,7 @@
 
 > [!TIP]
 > **工具搭配建议**：先用 `ace5pro-dtbo-tweaker` 刷入修改版 DTBO 放开硬件上限，再用 `ace5pro-menghua-tool` 做运行时控流与温度保护。
-> 5A PPS 与公版 UFCS 7A 必须先刷 DTBO；只刷 DTBO 则没有闭环温控与过压保护。
+> 5A PPS 与公版 UFCS 7A 必须先刷 DTBO。只刷 DTBO 只有静态阈值，闭环温控、过压三重保护与 2.8V 关机截止需要模块。
 > **刷入修改版 DTBO 后严禁回锁 Bootloader**，否则会因 AVB hash 校验失败变砖。
 
 <details>
@@ -97,7 +103,7 @@
 <p>
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/Linux%20Kernel-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux Kernel" />
-  <img src="https://img.shields.io/badge/Shell-mksh-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell (mksh)" />
+  <img src="https://img.shields.io/badge/Shell%20(mksh)-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell (mksh)" />
   <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
