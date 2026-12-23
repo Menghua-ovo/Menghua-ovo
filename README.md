@@ -1,0 +1,111 @@
+<div align="center">
+
+<h1>Hi, I'm Menghua 👋</h1>
+
+<p><b>一加 Ace 5 Pro（PKR110）充电与系统调优工具作者：从 DTBO、内核钩子到 WebUI 的全链路改造。</b></p>
+
+<p>
+  <a href="https://github.com/Menghua-ovo?tab=followers">
+    <img src="https://img.shields.io/github/followers/Menghua-ovo?style=flat-square&logo=github&label=Followers&color=24292f" alt="Followers" />
+  </a>
+  <a href="https://github.com/Menghua-ovo?tab=repositories">
+    <img src="https://img.shields.io/github/stars/Menghua-ovo?affiliations=OWNER&style=flat-square&logo=github&label=Total%20Stars&color=e3b341" alt="Total Stars" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-OnePlus%20Ace%205%20Pro-eb0028?style=flat-square&logo=oneplus&logoColor=white" alt="Focus" />
+  <img src="https://img.shields.io/badge/Platform-Android%20Root-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Platform" />
+</p>
+
+</div>
+
+---
+
+## 📱 核心开源项目
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧰 <a href="https://github.com/Menghua-ovo/ace5pro-menghua-tool">梦华 Ace 5 Pro 工具箱</a></h3>
+      <p>
+        <a href="https://github.com/Menghua-ovo/ace5pro-menghua-tool/releases/latest">
+          <img src="https://img.shields.io/github/v/release/Menghua-ovo/ace5pro-menghua-tool?style=flat-square&label=Release&color=0969da" alt="Release" />
+        </a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-menghua-tool/releases">
+          <img src="https://img.shields.io/github/downloads/Menghua-ovo/ace5pro-menghua-tool/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" />
+        </a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-menghua-tool/stargazers">
+          <img src="https://img.shields.io/github/stars/Menghua-ovo/ace5pro-menghua-tool?style=flat-square&label=Stars&color=e3b341" alt="Stars" />
+        </a>
+      </p>
+      <p>一加 Ace 5 Pro 的 KernelSU / Magisk 模块：把充电、温控、触控、音量、内存与界面整合进一个工具箱。</p>
+      <ul>
+        <li><b>充电控制</b>：闭环恒压、5A PPS、公版 UFCS 7A、亮屏快充、过压三重保护</li>
+        <li><b>系统调优</b>：解容、触控采样率、媒体音量、ZRAM、2% 防超级省电</li>
+        <li><b>体验</b>：四页 WebUI（双风格）、可选 APK 外壳、SHA-256 校验的在线更新</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker">Ace 5 Pro DTBO Tweaker</a></h3>
+      <p>
+        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/releases/latest">
+          <img src="https://img.shields.io/github/v/release/Menghua-ovo/ace5pro-dtbo-tweaker?style=flat-square&label=Release&color=0969da" alt="Release" />
+        </a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/releases">
+          <img src="https://img.shields.io/github/downloads/Menghua-ovo/ace5pro-dtbo-tweaker/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" />
+        </a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/stargazers">
+          <img src="https://img.shields.io/github/stars/Menghua-ovo/ace5pro-dtbo-tweaker?style=flat-square&label=Stars&color=e3b341" alt="Stars" />
+        </a>
+      </p>
+      <p>在手机上生成并刷入修改版 DTBO，解锁刷新率与充电上限，全程本地处理、不联网。</p>
+      <ul>
+        <li><b>刷新率超频</b>：30–200 Hz 自定义档位，实测 144 Hz 为实用上限</li>
+        <li><b>充电上限</b>：PPS 55W、UFCS 7A、SuperVOOC 提速，4 档策略可选</li>
+        <li><b>防砖</b>：免禁 AVB、自动备份、刷后回读 SHA-256、A/B 槽位恢复</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+> [!TIP]
+> **工具搭配建议**：先用 `ace5pro-dtbo-tweaker` 刷入修改版 DTBO 放开硬件上限，再用 `ace5pro-menghua-tool` 做运行时控流与温度保护。
+> 5A PPS 与公版 UFCS 7A 必须先刷 DTBO；只刷 DTBO 则没有闭环温控与过压保护。
+> **刷入修改版 DTBO 后严禁回锁 Bootloader**，否则会因 AVB hash 校验失败变砖。
+
+<details>
+<summary><b>更多公开仓库与实验项目</b></summary>
+
+| 仓库 | 简介 | 状态 |
+| :--- | :--- | :--- |
+| [`lol-blue-essence-shop`](https://github.com/Menghua-ovo/lol-blue-essence-shop) | 英雄联盟国服蓝色精粹商店批量购买工具（LCU + 道聚城双通道，支持盲盒开箱） | 维护中 |
+| [`ace5pro-dtbo-charging-tweaker`](https://github.com/Menghua-ovo/ace5pro-dtbo-charging-tweaker) | 早期 DTBO 充电修改工具，已由 DTBO Tweaker 取代 | 已归档 |
+| [`Ace5Pro-Touch-Module`](https://github.com/Menghua-ovo/Ace5Pro-Touch-Module) | 早期触控采样率模块，功能已并入梦华工具箱 | 已归档 |
+
+</details>
+
+---
+
+## 🔬 近期开发动态
+
+- **2026-12-22 · 梦华工具箱 V2.4.0**：新增实时限流归因与 OTA 自检联动（开机缓存 DTBO 能力，OTA 后提示补刷）。
+- **2026-12-22 · DTBO Tweaker v1.1.0**：防砖加固（刷入 / 恢复前校验机型与分区大小、刷后回读 SHA-256）、体积瘦身、与工具箱联动。
+- **2026-12-11 · 精粹商店助手 v2.8.5**：修复误杀客户端、列表去重。
+
+---
+
+## 🛠️ 技术栈与常用工具
+
+<p>
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Linux%20Kernel-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux Kernel" />
+  <img src="https://img.shields.io/badge/Shell-mksh-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell (mksh)" />
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+---
+
+<div align="center">
+  <sub>使用过程中如遇问题，请前往对应仓库提交 Issue 并附带系统版本与导出日志。</sub>
+</div>
