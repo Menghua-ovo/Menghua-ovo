@@ -19,7 +19,9 @@
   <a href="https://www.coolapk.com/u/2890594">
     <img src="https://img.shields.io/badge/%E9%85%B7%E5%AE%89-%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-11ab60?style=flat-square" alt="酷安个人主页" />
   </a>
-  <img src="https://img.shields.io/badge/Project%20MHT%20QQ%E7%BE%A4-1139289736-12B7F5?style=flat-square&logo=qq&logoColor=white" alt="QQ 群：Project MHT（1139289736）" />
+  <a href="https://qm.qq.com/q/8QIkbbEARG">
+    <img src="https://img.shields.io/badge/Project%20MHT%20QQ%E7%BE%A4-1139289736-12B7F5?style=flat-square&logo=qq&logoColor=white" alt="QQ 群：Project MHT（1139289736）" />
+  </a>
 </p>
 
 </div>
@@ -119,5 +121,5 @@
 <div align="center">
   <sub>使用过程中如遇问题，请前往对应仓库提交 Issue 并附带系统版本与导出日志。</sub>
   <br />
-  <sub>开源交流群：QQ 群 <b>Project MHT</b>（群号 1139289736）</sub>
+  <sub>开源交流群：QQ 群 <a href="https://qm.qq.com/q/8QIkbbEARG"><b>Project MHT</b></a>（群号 1139289736）</sub>
 </div>
