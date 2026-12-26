@@ -19,6 +19,7 @@
   <a href="https://www.coolapk.com/u/2890594">
     <img src="https://img.shields.io/badge/%E9%85%B7%E5%AE%89-%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-11ab60?style=flat-square" alt="酷安个人主页" />
   </a>
+  <img src="https://img.shields.io/badge/Project%20MHT%20QQ%E7%BE%A4-1139289736-12B7F5?style=flat-square&logo=qq&logoColor=white" alt="QQ 群：Project MHT（1139289736）" />
 </p>
 
 </div>
@@ -46,6 +47,7 @@
       <ul>
         <li><b>充电控制</b>：闭环恒压、5A PPS、公版 UFCS 7A、亮屏快充、过压三重保护</li>
         <li><b>系统调优</b>：解容、触控采样率、媒体音量、ZRAM、2% 防超级省电</li>
+        <li><b>核心</b>：纯 <code>std</code> Rust 静态主控 <code>menghua_core</code>，KO 按 KMI 自动匹配（<code>ko_abi=7</code>），失败自动降级用户态</li>
         <li><b>体验</b>：四页 WebUI（双风格）、可选 APK 外壳、SHA-256 校验的在线更新</li>
       </ul>
     </td>
@@ -92,6 +94,7 @@
 
 ## 🔬 近期开发动态
 
+- **2026-12-26 · 梦华工具箱 V3.0.0**：主控迁移为纯 `std` Rust 静态二进制 `menghua_core`（aarch64-musl，零外部 crate）；KO 升级 `ko_abi=7`；开机自动检测 DTBO 能力并刷新 OTA 基线；诊断包统一脱敏。
 - **2026-12-22 · 梦华工具箱 V2.4.0**：新增实时限流归因与 OTA 自检联动（开机缓存 DTBO 能力，OTA 后提示补刷）。
 - **2026-12-22 · DTBO Tweaker v1.1.0**：防砖加固（刷入 / 恢复前校验机型与分区大小、刷后回读 SHA-256）、体积瘦身、与工具箱联动。
 - **2026-12-11 · 精粹商店助手 v2.8.5**：修复误杀客户端、列表去重。
@@ -104,6 +107,7 @@
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/Linux%20Kernel-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux Kernel" />
   <img src="https://img.shields.io/badge/Shell%20(mksh)-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell (mksh)" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -114,4 +118,6 @@
 
 <div align="center">
   <sub>使用过程中如遇问题，请前往对应仓库提交 Issue 并附带系统版本与导出日志。</sub>
+  <br />
+  <sub>开源交流群：QQ 群 <b>Project MHT</b>（群号 1139289736）</sub>
 </div>
