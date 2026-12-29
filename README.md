@@ -74,6 +74,9 @@
       </ul>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram">Ace 5 Pro LZ4KDS ZRAM</a></h3>
@@ -113,12 +116,10 @@
 
 ### 🧭 Ace 5 Pro 推荐安装组合（选谁不踩坑）
 
-| 使用需求 | 推荐组合 | 关键提示 |
-| :--- | :--- | :--- |
-| **日常省心 / 不改系统分区**（推荐大多数用户） | 单装 [`ace5pro-menghua-tool`](https://github.com/Menghua-ovo/ace5pro-menghua-tool)（`V3.1.0`） | 支持免改 DTBO 5A PPS（Hook G 可选）与零侵入内置 `lz4kds` ZRAM（按需开启），不改任何系统分区，无需再装独立 ZRAM 模块 |
-| **满血 5A PPS + 公版 UFCS 7A + 高刷超频** | [`ace5pro-dtbo-tweaker`](https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker) + [`ace5pro-menghua-tool`](https://github.com/Menghua-ovo/ace5pro-menghua-tool) | DTBO 解锁硬件上限，主仓接管闭环温控、三重过压保护与亮屏高刷自动恢复；**刷修改版 DTBO 后严禁回锁 BL** |
-| **只要纯内存压缩，不需要整套工具箱** | 单装 [`ace5pro-lz4kds-zram`](https://github.com/Menghua-ovo/ace5pro-lz4kds-zram)（`v1.0.0`） | 仅面向 KernelSU + GKI `6.6.118-android15-8-4k`；若日后再装主仓，主仓自动让渡（`rc=7`）不冲突 |
-| **学习免改 DTBO 5A PPS 内核机理** | 阅读 [`ace5pro-pps5a-ko`](https://github.com/Menghua-ovo/ace5pro-pps5a-ko)（`v0.4`） | 公开研究归档，不作日常使用，严禁与主仓 `cvchg.ko` 同时加载 |
+- **日常省心 / 不改系统分区（推荐大多数用户）** → 单装 [**`ace5pro-menghua-tool`**](https://github.com/Menghua-ovo/ace5pro-menghua-tool)（`V3.1.0`）：支持免改 DTBO 5A PPS（Hook G 可选）与零侵入内置 `lz4kds` ZRAM（按需开启），不改任何系统分区，无需再装独立 ZRAM 模块。
+- **满血 5A PPS + 公版 UFCS 7A + 高刷超频** → [**`ace5pro-dtbo-tweaker`**](https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker) + [**`ace5pro-menghua-tool`**](https://github.com/Menghua-ovo/ace5pro-menghua-tool)：DTBO 解锁硬件上限，主仓接管闭环温控、三重过压保护与亮屏高刷自动恢复；**刷修改版 DTBO 后严禁回锁 BL**。
+- **只要纯内存压缩，不需要整套工具箱** → 单装 [**`ace5pro-lz4kds-zram`**](https://github.com/Menghua-ovo/ace5pro-lz4kds-zram)（`v1.0.0`）：仅面向 KernelSU + GKI `6.6.118-android15-8-4k`；若日后再装主仓，主仓自动让渡（`rc=7`）不冲突。
+- **学习免改 DTBO 5A PPS 内核机理** → 阅读 [**`ace5pro-pps5a-ko`**](https://github.com/Menghua-ovo/ace5pro-pps5a-ko)（`v0.4`）：公开研究归档，不作日常使用，严禁与主仓 `cvchg.ko` 同时加载。
 
 <details>
 <summary><b>Ace 5 Pro 历史已归档子仓（2 个，已合并 / 取代）</b></summary>
