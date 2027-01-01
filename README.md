@@ -5,18 +5,10 @@
   </picture>
 
   <p>
-    <a href="https://github.com/Menghua-ovo?tab=followers">
-      <img src="https://img.shields.io/github/followers/Menghua-ovo?style=flat-square&logo=github&label=Followers&color=24292f" alt="Followers" />
-    </a>
-    <a href="https://github.com/Menghua-ovo?tab=repositories">
-      <img src="https://img.shields.io/github/stars/Menghua-ovo?affiliations=OWNER&style=flat-square&logo=github&label=Total%20Stars&color=e3b341" alt="Total Stars" />
-    </a>
-    <a href="https://www.coolapk.com/u/2890594">
-      <img src="https://img.shields.io/badge/%E9%85%B7%E5%AE%89-%E4%BD%BF%E4%B8%80%E9%A2%97%E5%BF%83%E5%85%8D%E4%BA%8E%E5%93%80%E4%BC%A4_-11ab60?style=flat-square" alt="酷安个人主页" />
-    </a>
-    <a href="https://qm.qq.com/q/8QIkbbEARG">
-      <img src="https://img.shields.io/badge/Project%20MHT%20QQ%E7%BE%A4-1139289736-12B7F5?style=flat-square&logo=qq&logoColor=white" alt="QQ 群：Project MHT（1139289736）" />
-    </a>
+    <a href="https://github.com/Menghua-ovo?tab=followers"><img src="https://img.shields.io/github/followers/Menghua-ovo?style=flat-square&logo=github&label=Followers&color=24292f" alt="Followers" /></a>
+    <a href="https://github.com/Menghua-ovo?tab=repositories"><img src="https://img.shields.io/github/stars/Menghua-ovo?affiliations=OWNER&style=flat-square&logo=github&label=Total%20Stars&color=e3b341" alt="Total Stars" /></a>
+    <a href="https://www.coolapk.com/u/2890594"><img src="https://img.shields.io/badge/%E9%85%B7%E5%AE%89-%E4%BD%BF%E4%B8%80%E9%A2%97%E5%BF%83%E5%85%8D%E4%BA%8E%E5%93%80%E4%BC%A4_-11ab60?style=flat-square" alt="酷安个人主页" /></a>
+    <a href="https://qm.qq.com/q/8QIkbbEARG"><img src="https://img.shields.io/badge/Project%20MHT%20QQ%E7%BE%A4-1139289736-12B7F5?style=flat-square&logo=qq&logoColor=white" alt="QQ 群：Project MHT（1139289736）" /></a>
   </p>
 </div>
 
@@ -33,18 +25,12 @@
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="100%" valign="top">
       <h3>🦋 <a href="https://github.com/Menghua-ovo/menghua-tempo">梦华萤律 · Menghua Tempo</a></h3>
       <p>
-        <a href="https://github.com/Menghua-ovo/menghua-tempo/releases/latest">
-          <img src="https://img.shields.io/github/v/release/Menghua-ovo/menghua-tempo?style=flat-square&label=Release&color=0969da" alt="Release" />
-        </a>
-        <a href="https://github.com/Menghua-ovo/menghua-tempo/releases">
-          <img src="https://img.shields.io/github/downloads/Menghua-ovo/menghua-tempo/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" />
-        </a>
-        <a href="https://github.com/Menghua-ovo/menghua-tempo/stargazers">
-          <img src="https://img.shields.io/github/stars/Menghua-ovo/menghua-tempo?style=flat-square&label=Stars&color=e3b341" alt="Stars" />
-        </a>
+        <a href="https://github.com/Menghua-ovo/menghua-tempo/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/menghua-tempo?style=flat-square&label=Release&color=0969da" alt="Release" /></a>
+        <a href="https://github.com/Menghua-ovo/menghua-tempo/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/menghua-tempo/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" /></a>
+        <a href="https://github.com/Menghua-ovo/menghua-tempo/stargazers"><img src="https://img.shields.io/github/stars/Menghua-ovo/menghua-tempo?style=flat-square&label=Stars&color=e3b341" alt="Stars" /></a>
         <img src="https://img.shields.io/badge/Recommend-%E6%97%A5%E5%B8%B8%E4%B8%BB%E5%8A%9B%E9%A6%96%E9%80%89-0d9488?style=flat-square" alt="日常主力首选" />
       </p>
       <p><b>欧加系（一加 / OPPO / 真我）充电管理与系统调校主力模块</b>（原「梦华 Ace 5 Pro 工具箱」全面升级，一加 Ace 5 Pro 旗舰深度定制）。纯 <code>std</code> Rust 静态主控 + 5-KMI 内核钩子，<b>日常使用装这一个就够</b>。</p>
@@ -55,19 +41,16 @@
       </ul>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker">萤律 DTBO（Ace 5 Pro DTBO Tweaker）</a></h3>
       <p>
-        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/releases/latest">
-          <img src="https://img.shields.io/github/v/release/Menghua-ovo/ace5pro-dtbo-tweaker?style=flat-square&label=Release&color=0969da" alt="Release" />
-        </a>
-        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/releases">
-          <img src="https://img.shields.io/github/downloads/Menghua-ovo/ace5pro-dtbo-tweaker/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" />
-        </a>
-        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/stargazers">
-          <img src="https://img.shields.io/github/stars/Menghua-ovo/ace5pro-dtbo-tweaker?style=flat-square&label=Stars&color=e3b341" alt="Stars" />
-        </a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/ace5pro-dtbo-tweaker?style=flat-square&label=Release&color=0969da" alt="Release" /></a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/ace5pro-dtbo-tweaker/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" /></a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/stargazers"><img src="https://img.shields.io/github/stars/Menghua-ovo/ace5pro-dtbo-tweaker?style=flat-square&label=Stars&color=e3b341" alt="Stars" /></a>
       </p>
       <p><b>一加 Ace 5 Pro 离线硬件破限工坊</b>：本地直改并刷入 DTBO 分区，进阶配套、日常非必装（刷后严禁回锁 BL）。</p>
       <ul>
@@ -78,15 +61,9 @@
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram">Ace 5 Pro 独立 ZRAM 模块（LZ4KDS）</a></h3>
       <p>
-        <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram/releases/latest">
-          <img src="https://img.shields.io/github/v/release/Menghua-ovo/ace5pro-lz4kds-zram?style=flat-square&label=Release&color=0969da" alt="Release" />
-        </a>
-        <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram/releases">
-          <img src="https://img.shields.io/github/downloads/Menghua-ovo/ace5pro-lz4kds-zram/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" />
-        </a>
-        <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram/stargazers">
-          <img src="https://img.shields.io/github/stars/Menghua-ovo/ace5pro-lz4kds-zram?style=flat-square&label=Stars&color=e3b341" alt="Stars" />
-        </a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/ace5pro-lz4kds-zram?style=flat-square&label=Release&color=0969da" alt="Release" /></a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/ace5pro-lz4kds-zram/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" /></a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram/stargazers"><img src="https://img.shields.io/github/stars/Menghua-ovo/ace5pro-lz4kds-zram?style=flat-square&label=Stars&color=e3b341" alt="Stars" /></a>
       </p>
       <p><b>一加 Ace 5 Pro 独立纯开源 ZRAM 侧载</b>：面向只想单独使用 LZ4KDS 内存压缩、不装整套主力模块的用户。</p>
       <ul>
@@ -120,15 +97,9 @@
     <td width="50%" valign="top">
       <h3>🎮 <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance">联想小新平板 Pro GT · 画面增强</a></h3>
       <p>
-        <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/releases/latest">
-          <img src="https://img.shields.io/github/v/release/Menghua-ovo/tb710fu-magicos10-gpp-enhance?style=flat-square&label=Release&color=0969da" alt="Release" />
-        </a>
-        <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/releases">
-          <img src="https://img.shields.io/github/downloads/Menghua-ovo/tb710fu-magicos10-gpp-enhance/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" />
-        </a>
-        <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/stargazers">
-          <img src="https://img.shields.io/github/stars/Menghua-ovo/tb710fu-magicos10-gpp-enhance?style=flat-square&label=Stars&color=e3b341" alt="Stars" />
-        </a>
+        <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/tb710fu-magicos10-gpp-enhance?style=flat-square&label=Release&color=0969da" alt="Release" /></a>
+        <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/tb710fu-magicos10-gpp-enhance/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" /></a>
+        <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/stargazers"><img src="https://img.shields.io/github/stars/Menghua-ovo/tb710fu-magicos10-gpp-enhance?style=flat-square&label=Stars&color=e3b341" alt="Stars" /></a>
       </p>
       <p>面向 <b>TB710FU（SM8650Q）MagicOS 10 移植环境</b> 的纯内存系统级画质与帧率增强模块，零改分区、SELinux Enforcing。</p>
       <ul>
@@ -139,15 +110,9 @@
     <td width="50%" valign="top">
       <h3>🛒 <a href="https://github.com/Menghua-ovo/lol-blue-essence-shop">精粹商店助手 · Windows</a></h3>
       <p>
-        <a href="https://github.com/Menghua-ovo/lol-blue-essence-shop/releases/latest">
-          <img src="https://img.shields.io/github/v/release/Menghua-ovo/lol-blue-essence-shop?style=flat-square&label=Release&color=0969da" alt="Release" />
-        </a>
-        <a href="https://github.com/Menghua-ovo/lol-blue-essence-shop/releases">
-          <img src="https://img.shields.io/github/downloads/Menghua-ovo/lol-blue-essence-shop/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" />
-        </a>
-        <a href="https://github.com/Menghua-ovo/lol-blue-essence-shop/stargazers">
-          <img src="https://img.shields.io/github/stars/Menghua-ovo/lol-blue-essence-shop?style=flat-square&label=Stars&color=e3b341" alt="Stars" />
-        </a>
+        <a href="https://github.com/Menghua-ovo/lol-blue-essence-shop/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/lol-blue-essence-shop?style=flat-square&label=Release&color=0969da" alt="Release" /></a>
+        <a href="https://github.com/Menghua-ovo/lol-blue-essence-shop/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/lol-blue-essence-shop/total?style=flat-square&label=Downloads&color=2ea44f" alt="Downloads" /></a>
+        <a href="https://github.com/Menghua-ovo/lol-blue-essence-shop/stargazers"><img src="https://img.shields.io/github/stars/Menghua-ovo/lol-blue-essence-shop?style=flat-square&label=Stars&color=e3b341" alt="Stars" /></a>
       </p>
       <p><b>英雄联盟国服蓝色精粹商店批量购买与盲盒开箱工具</b>（Windows 10/11 x64），纯绿色解压即用，不注入游戏、不改内存。</p>
       <ul>
