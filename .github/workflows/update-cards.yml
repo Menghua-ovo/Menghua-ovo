@@ -1,8 +1,6 @@
 name: Update Profile Cards
 
 on:
-  schedule:
-    - cron: "30 0 * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,19 +13,17 @@ jobs:
       - name: Checkout profile repo
         uses: actions/checkout@v4
 
-      - name: Render profile SVG cards with latest release stats
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Render profile hero SVGs
         run: python3 scripts/render_cards.py
 
-      - name: Commit updated SVG cards if changed
+      - name: Commit updated SVGs if changed
         run: |
           if git diff --quiet assets/; then
-            echo "No card updates."
+            echo "No SVG updates."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/card-*.svg assets/footer-card-*.svg assets/profile-hero-*.svg assets/section-*.svg
-          git commit -m "chore(cards): refresh release versions and download counts"
+          git add assets/profile-hero-*.svg
+          git commit -m "chore(profile): refresh hero SVGs"
           git push
