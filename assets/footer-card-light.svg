@@ -21,8 +21,8 @@
     <path fill="#f59e0b" d="M 208,145.5 C 215,176.5 221,193.5 247,205.5 C 224,216.5 216,235.5 208,276.5 C 200,235.5 192,216.5 169,205.5 C 195,193.5 201,176.5 208,145.5 Z"/>
   </g>
   <text x="30" y="34" fill="#0f172a" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700">Contact &amp; Feedback · 交流与反馈</text>
-  <rect x="292" y="17" width="170" height="22" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#99f6e4" stroke-width="1.1"/>
-  <text x="377" y="31.5" text-anchor="middle" fill="#0f766e" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="600">一键导出脱敏诊断包优先</text>
-  <text x="30" y="61" fill="#334155" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.8">For issues, include device model, OS/kernel build, version &amp; repro steps (attach diagnostic bundle for Menghua Tempo).</text>
+  <rect x="342" y="17" width="184" height="22" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#99f6e4" stroke-width="1.1"/>
+  <text x="434" y="31.5" text-anchor="middle" fill="#0f766e" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" font-weight="600">一键导出脱敏诊断包优先</text>
+  <text x="30" y="61" fill="#334155" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5">For issues, include device model, OS/kernel build, version &amp; repro steps (attach diagnostic bundle for Menghua Tempo).</text>
   <text x="30" y="83" fill="#475569" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.2">提 Issue 反馈请附机型与系统版本、模块与 App 版本及复现步骤（梦华萤律可在诊断页一键导出脱敏诊断包）。</text>
 </svg>

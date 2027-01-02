@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="32" viewBox="0 0 422 32" fill="none">
+  <defs>
+    <linearGradient id="sec_utilities_d_bg" x1="0" y1="0" x2="422" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b1e36"/><stop offset="1" stop-color="#13293d"/>
+    </linearGradient>
+    <linearGradient id="sec_utilities_d_wg" x1="40" y1="80" x2="376" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="420.50" height="30.50" rx="15.25" fill="url(#sec_utilities_d_bg)" stroke="#1f496e" stroke-width="1.25"/>
+  <polygon points="22,8.5 29.5,16 22,23.5 14.5,16" fill="url(#sec_utilities_d_wg)" stroke="#fbbf24" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="22,12 25.5,16 22,20 18.5,16" fill="#ffffff" fill-opacity="0.4"/>
+  <text x="41" y="20.4" fill="#7dd3fc" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="600" letter-spacing="0.2">Tablet &amp; Desktop Utilities · 平板画质与桌面工具</text>
+  <circle cx="407" cy="16.0" r="2.7" fill="#fbbf24"/>
+</svg>

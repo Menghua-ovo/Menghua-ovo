@@ -37,35 +37,35 @@
   </g>
 
   <!-- Title & category pill -->
-  <text x="90" y="42" fill="#0c2238" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18.5" font-weight="700" letter-spacing="0.2">ace5pro-lz4kds-zram</text>
-  <rect x="294.8" y="25" width="126.2" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.88" stroke="#7dd3fc" stroke-width="1.1"/>
-  <text x="357.9" y="39.2" text-anchor="middle" fill="#0369a1" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="600">独立侧载 · 纯开源 CI</text>
+  <text x="90" y="42" fill="#0c2238" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18.0" font-weight="700" letter-spacing="0.15">ace5pro-lz4kds-zram</text>
+  <rect x="351.4" y="24.5" width="142.2" height="22" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#7dd3fc" stroke-width="1.1"/>
+  <text x="422.4" y="39.3" text-anchor="middle" fill="#0369a1" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" font-weight="600">独立侧载 · 纯开源 CI</text>
 
   <!-- Right-top release & download pills -->
-  <rect x="740.0" y="24" width="54.0" height="22" rx="11" fill="#0284c7" stroke="#0284c7" stroke-width="1"/>
-  <text x="767.0" y="38.8" text-anchor="middle" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="700">v1.1.2</text>
-  <rect x="802.0" y="24" width="56.0" height="22" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1"/>
-  <text x="830.0" y="38.8" text-anchor="middle" fill="#0369a1" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="600">20 ↓</text>
+  <rect x="719.3" y="24" width="64.7" height="22" rx="11" fill="#0284c7" stroke="#0284c7" stroke-width="1"/>
+  <text x="751.7" y="38.8" text-anchor="middle" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700">v1.1.2</text>
+  <rect x="792.0" y="24" width="66.0" height="22" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1"/>
+  <text x="825.0" y="38.8" text-anchor="middle" fill="#0369a1" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600">20 ↓</text>
 
   <!-- Bilingual description -->
-  <text x="90" y="66.5" fill="#1e3a5f" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="400">Standalone pure-source KernelSU preinit LZ4KDS + SDDC ZRAM module for Ace 5 Pro (ColorOS 15–17)</text>
-  <text x="90" y="86.5" fill="#3b5b7a" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="400">Ace 5 Pro 独立纯开源 LZ4KDS + SDDC 内存压缩模块（与梦华萤律内置方案二选一）</text>
+  <text x="90" y="66.5" fill="#1e3a5f" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.8" font-weight="400">Standalone pure-source KernelSU preinit LZ4KDS + SDDC ZRAM module for Ace 5 Pro (ColorOS 15–17)</text>
+  <text x="90" y="86.5" fill="#3b5b7a" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="400">Ace 5 Pro 独立纯开源 LZ4KDS + SDDC 内存压缩模块（与梦华萤律内置方案二选一）</text>
 
   <!-- Tech stack pills -->
-  <g font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="600">
-    <rect x="90.0" y="99" width="85.6" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1"/>
-    <circle cx="100.5" cy="109.5" r="3.2" fill="#eab308"/>
-    <text x="108.5" y="113.2" fill="#0f2942">C (Kernel)</text>
-    <rect x="182.6" y="99" width="76.4" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1"/>
-    <circle cx="193.1" cy="109.5" r="3.2" fill="#14b8a6"/>
-    <text x="201.1" y="113.2" fill="#0f2942">KernelSU</text>
-    <rect x="266.0" y="99" width="53.3" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1"/>
-    <circle cx="276.5" cy="109.5" r="3.2" fill="#22c55e"/>
-    <text x="284.5" y="113.2" fill="#0f2942">Shell</text>
-    <rect x="326.3" y="99" width="52.0" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1"/>
-    <circle cx="336.8" cy="109.5" r="3.2" fill="#38bdf8"/>
-    <text x="344.8" y="113.2" fill="#0f2942">CI</text>
+  <g font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11" font-weight="600">
+    <rect x="90.0" y="99" width="104.2" height="22" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1"/>
+    <circle cx="101.5" cy="110" r="3.2" fill="#eab308"/>
+    <text x="110.5" y="113.8" fill="#0f2942">C (Kernel)</text>
+    <rect x="202.2" y="99" width="96.2" height="22" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1"/>
+    <circle cx="213.7" cy="110" r="3.2" fill="#14b8a6"/>
+    <text x="222.7" y="113.8" fill="#0f2942">KernelSU</text>
+    <rect x="306.4" y="99" width="67.0" height="22" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1"/>
+    <circle cx="317.9" cy="110" r="3.2" fill="#22c55e"/>
+    <text x="326.9" y="113.8" fill="#0f2942">Shell</text>
+    <rect x="381.4" y="99" width="60.0" height="22" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1"/>
+    <circle cx="392.9" cy="110" r="3.2" fill="#38bdf8"/>
+    <text x="401.9" y="113.8" fill="#0f2942">CI</text>
   </g>
 
-  <text x="858.0" y="113" text-anchor="end" fill="#0284c7" fill-opacity="0.82" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="600">View Repo →</text>
+  <text x="858.0" y="114" text-anchor="end" fill="#0284c7" fill-opacity="0.82" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="600">View Repo →</text>
 </svg>

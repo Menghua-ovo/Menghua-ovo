@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg" />
-    <img src="assets/profile-banner-light.svg" width="100%" alt="Menghua · 梦华" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg" />
+    <img src="assets/profile-hero-light.svg" width="100%" alt="Menghua · 梦华" />
   </picture>
 
 <p>
@@ -10,31 +10,28 @@
   <a href="https://www.coolapk.com/u/2890594"><img src="https://img.shields.io/badge/Coolapk-%40%E4%BD%BF%E4%B8%80%E9%A2%97%E5%BF%83%E5%85%8D%E4%BA%8E%E5%93%80%E4%BC%A4_-11ab60?style=flat-square" alt="Coolapk @使一颗心免于哀伤_" /></a>
   <a href="https://qm.qq.com/q/8QIkbbEARG"><img src="https://img.shields.io/badge/Project%20MHT%20QQ-1139289736-12B7F5?style=flat-square&logo=qq&logoColor=white" alt="QQ Group: Project MHT (1139289736)" /></a>
 </p>
-</div>
 
-Independent Android low-level developer & Windows utility maker focused on OPLUS/OnePlus charging control, Linux kernel modules, DTBO hardware tuning, and Qualcomm display/graphics pipelines.
-
-独立 Android 底层模块与 Windows 桌面小工具作者，专注欧加 / 一加恒压快充控制、Linux 内核模块、DTBO 硬件调校与高通图形管线增强。
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-24292f?style=flat-square&logo=rust&logoColor=F74C00" alt="Rust" />
-  <img src="https://img.shields.io/badge/C%20%2F%20Linux%20Kernel-24292f?style=flat-square&logo=linux&logoColor=FCC624" alt="C / Linux Kernel" />
-  <img src="https://img.shields.io/badge/Android%20%2F%20Java-24292f?style=flat-square&logo=android&logoColor=3DDC84" alt="Android / Java" />
-  <img src="https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/KernelSU-24292f?style=flat-square&logo=gnu&logoColor=0f9d8a" alt="KernelSU" />
-  <img src="https://img.shields.io/badge/WebUI-24292f?style=flat-square&logo=html5&logoColor=E34F26" alt="WebUI" />
-</p>
-
-<p align="center">
+<p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/wing-divider-dark.svg" />
     <img src="assets/wing-divider-light.svg" width="100%" alt="" />
   </picture>
 </p>
 
-## Featured Projects
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-featured-dark.svg" />
+    <img src="assets/section-featured-light.svg" height="32" alt="Featured Projects · 精选开源项目" />
+  </picture>
+</p>
+</div>
 
-### Android Kernel & Power (OnePlus / OPLUS)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-android-dark.svg" />
+    <img src="assets/section-android-light.svg" height="30" alt="Android Kernel &amp; Power · 欧加 / 一加底层与控充" />
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://github.com/Menghua-ovo/menghua-tempo">
@@ -63,7 +60,12 @@ Independent Android low-level developer & Windows utility maker focused on OPLUS
   </a>
 </p>
 
-### Tablet & Desktop Utilities
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-utilities-dark.svg" />
+    <img src="assets/section-utilities-light.svg" height="30" alt="Tablet &amp; Desktop Utilities · 平板画质与桌面工具" />
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance">
