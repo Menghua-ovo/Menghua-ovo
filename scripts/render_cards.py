@@ -162,22 +162,22 @@ PROJECTS: list[dict[str, Any]] = [
 
 
 def est_px(text: str, font_size: float) -> float:
-    """Generous glyph width estimate safe for wide / stylized custom system fonts."""
+    """Calibrated glyph width estimate matched against live custom system fonts."""
     w = 0.0
     for ch in text:
         code = ord(ch)
         if code > 0x2E7F:
-            w += 1.08
+            w += 1.04
         elif ch in " ilI.,:;!'|/·":
-            w += 0.44
+            w += 0.36
         elif ch in "()-_+=<>":
-            w += 0.54
+            w += 0.48
         elif ch in "MW@#%&":
-            w += 0.92
+            w += 0.82
         elif ch.isupper():
-            w += 0.80
+            w += 0.68
         else:
-            w += 0.75
+            w += 0.61
     return w * font_size
 
 
@@ -864,18 +864,18 @@ def render_project_card(proj: dict[str, Any], ver: str, downloads: int, mode: st
     dl_x = right_edge - dl_w
     ver_x = dl_x - 8.0 - ver_w
 
-    # Left title + well-spaced tag pill (clamped so it never collides with right pills)
+    # Left title + balanced 14px breathing gap to tag pill
     title_x = 90.0
     title_size = 17.5 if len(proj["title"]) > 24 else 18.0
     title_w = est_px(proj["title"], title_size)
-    tag_w = max(108.0, est_px(proj["tag_pill"], 11.0) + 26.0)
-    tag_x = min(title_x + title_w + 18.0, ver_x - 14.0 - tag_w)
+    tag_w = max(96.0, est_px(proj["tag_pill"], 11.0) + 22.0)
+    tag_x = min(title_x + title_w + 14.0, ver_x - 14.0 - tag_w)
 
-    # Bottom stack pills with generous padding for wide custom fonts
+    # Bottom stack pills with symmetric padding
     stack_parts: list[str] = []
     sx = 90.0
     for label, dot_color in proj["stacks"]:
-        pw = max(60.0, est_px(label, 11.0) + 32.0)
+        pw = max(54.0, est_px(label, 11.0) + 28.0)
         esc_label = html.escape(label)
         stack_parts.append(
             f'    <rect x="{sx:.1f}" y="99" width="{pw:.1f}" height="22" rx="11" '

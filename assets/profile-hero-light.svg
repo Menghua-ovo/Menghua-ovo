@@ -40,14 +40,14 @@
   <text x="40" y="56" fill="#0f172a" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="700" letter-spacing="0.3">梦华 · Menghua-ovo</text>
   <text x="40" y="88" fill="#334155" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="400">Android Root 模块与 Windows 工具开发者 ｜ 代表作：梦华萤律（Menghua Tempo）</text>
   <g font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.4" font-weight="600">
-    <rect x="40.0" y="114" width="147.9" height="28" rx="14" fill="#ffffff" fill-opacity="0.86" stroke="#99f6e4" stroke-width="1.1"/>
-    <text x="113.9" y="132" text-anchor="middle" fill="#0f766e">梦华萤律 · 欧加系控充</text>
-    <rect x="196.9" y="114" width="166.6" height="28" rx="14" fill="#ffffff" fill-opacity="0.86" stroke="#99f6e4" stroke-width="1.1"/>
-    <text x="280.1" y="132" text-anchor="middle" fill="#0f766e">Rust + 5-KMI 内核钩子</text>
-    <rect x="372.4" y="114" width="170.7" height="28" rx="14" fill="#ffffff" fill-opacity="0.86" stroke="#99f6e4" stroke-width="1.1"/>
-    <text x="457.7" y="132" text-anchor="middle" fill="#0f766e">萤律 DTBO · ZRAM 侧载</text>
-    <rect x="552.1" y="114" width="152.5" height="28" rx="14" fill="#ffffff" fill-opacity="0.86" stroke="#99f6e4" stroke-width="1.1"/>
-    <text x="628.3" y="132" text-anchor="middle" fill="#0f766e">TB710FU &amp; PC 工具</text>
+    <rect x="40.0" y="114" width="141.0" height="28" rx="14" fill="#ffffff" fill-opacity="0.86" stroke="#99f6e4" stroke-width="1.1"/>
+    <text x="110.5" y="132" text-anchor="middle" fill="#0f766e">梦华萤律 · 欧加系控充</text>
+    <rect x="190.0" y="114" width="149.5" height="28" rx="14" fill="#ffffff" fill-opacity="0.86" stroke="#99f6e4" stroke-width="1.1"/>
+    <text x="264.7" y="132" text-anchor="middle" fill="#0f766e">Rust + 5-KMI 内核钩子</text>
+    <rect x="348.5" y="114" width="153.6" height="28" rx="14" fill="#ffffff" fill-opacity="0.86" stroke="#99f6e4" stroke-width="1.1"/>
+    <text x="425.2" y="132" text-anchor="middle" fill="#0f766e">萤律 DTBO · ZRAM 侧载</text>
+    <rect x="511.0" y="114" width="134.7" height="28" rx="14" fill="#ffffff" fill-opacity="0.86" stroke="#99f6e4" stroke-width="1.1"/>
+    <text x="578.4" y="132" text-anchor="middle" fill="#0f766e">TB710FU &amp; PC 工具</text>
   </g>
 
   <!-- Embedded glass sub-card (大卡套小卡: bilingual bio + tech stack pills) -->
@@ -56,23 +56,23 @@
   <text x="46" y="214" fill="#475569" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="400">独立 Android 底层模块与 Windows 桌面小工具作者，专注欧加 / 一加恒压控充、Linux 内核模块、DTBO 硬件调校与高通图形管线增强。</text>
   <line x1="46" y1="234" x2="834" y2="234" stroke="#ccfbf1" stroke-width="1.1"/>
   <g font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="600">
-    <rect x="46.0" y="251" width="66.2" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="46.0" y="251" width="62.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
     <circle cx="58.0" cy="263" r="3.4" fill="#f97316"/>
     <text x="67.0" y="267" fill="#1e293b">Rust</text>
-    <rect x="120.2" y="251" width="147.2" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
-    <circle cx="132.2" cy="263" r="3.4" fill="#eab308"/>
-    <text x="141.2" y="267" fill="#1e293b">C / Linux Kernel</text>
-    <rect x="275.4" y="251" width="136.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
-    <circle cx="287.4" cy="263" r="3.4" fill="#22c55e"/>
-    <text x="296.4" y="267" fill="#1e293b">Android / Java</text>
-    <rect x="420.2" y="251" width="83.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
-    <circle cx="432.2" cy="263" r="3.4" fill="#3b82f6"/>
-    <text x="441.2" y="267" fill="#1e293b">Python</text>
-    <rect x="511.2" y="251" width="97.4" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
-    <circle cx="523.2" cy="263" r="3.4" fill="#14b8a6"/>
-    <text x="532.2" y="267" fill="#1e293b">KernelSU</text>
-    <rect x="616.6" y="251" width="73.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
-    <circle cx="628.6" cy="263" r="3.4" fill="#0ea5e9"/>
-    <text x="637.6" y="267" fill="#1e293b">WebUI</text>
+    <rect x="116.0" y="251" width="126.9" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="128.0" cy="263" r="3.4" fill="#eab308"/>
+    <text x="137.0" y="267" fill="#1e293b">C / Linux Kernel</text>
+    <rect x="250.9" y="251" width="118.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="262.9" cy="263" r="3.4" fill="#22c55e"/>
+    <text x="271.9" y="267" fill="#1e293b">Android / Java</text>
+    <rect x="376.9" y="251" width="73.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="388.9" cy="263" r="3.4" fill="#3b82f6"/>
+    <text x="397.9" y="267" fill="#1e293b">Python</text>
+    <rect x="458.7" y="251" width="86.2" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="470.7" cy="263" r="3.4" fill="#14b8a6"/>
+    <text x="479.7" y="267" fill="#1e293b">KernelSU</text>
+    <rect x="552.9" y="251" width="66.5" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="564.9" cy="263" r="3.4" fill="#0ea5e9"/>
+    <text x="573.9" y="267" fill="#1e293b">WebUI</text>
   </g>
 </svg>
