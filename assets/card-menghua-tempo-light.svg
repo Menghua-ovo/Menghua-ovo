@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="132" viewBox="0 0 880 132" fill="none">
+  <defs>
+    <linearGradient id="menghua_tempo_l_bg" x1="0" y1="0" x2="880" y2="132" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ecfdf5"/><stop offset="0.52" stop-color="#f0f9ff"/><stop offset="1" stop-color="#fefce8"/></linearGradient>
+    <radialGradient id="menghua_tempo_l_g1" cx="760" cy="40" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="menghua_tempo_l_g2" cx="120" cy="120" r="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fde68a" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="menghua_tempo_l_wg" x1="40" y1="80" x2="376" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="130" rx="20" fill="url(#menghua_tempo_l_bg)" stroke="#99f6e4" stroke-width="1.35"/>
+  <rect x="1" y="1" width="878" height="130" rx="20" fill="url(#menghua_tempo_l_g1)"/>
+  <rect x="1" y="1" width="878" height="130" rx="20" fill="url(#menghua_tempo_l_g2)"/>
+
+  <path d="M 620,130 C 675,64 755,30 868,38" stroke="#0d9488" stroke-opacity="0.18" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <path d="M 660,130 C 712,82 778,56 870,66" stroke="#f59e0b" stroke-opacity="0.20" stroke-width="1.1"/>
+  <g transform="translate(722, -6) scale(0.36)" opacity="0.12">
+    <path fill="url(#menghua_tempo_l_wg)" d="M 29,83.5 C 62,102.5 107,94.5 148,129.5 L 188,174.5 L 165,207.5 C 149,176.5 109,172.5 82,155.5 C 53,136.5 40,111.5 29,83.5 Z M 48,129.5 Q 61,161.5 73,180.5 C 89,205.5 119,213.5 159,210.5 L 142,180.5 L 130,183.5 Q 91,180.5 71,157.5 Q 58,144.5 48,129.5 Z M 141,76.5 Q 174,93.5 195,142.5 L 175,122.5 Q 161,98.5 141,76.5 Z M 171,223.5 C 114,218.5 71,247.5 53,319.5 Q 71,304.5 105,291.5 C 135,279.5 158,258.5 171,223.5 Z M 173,251.5 Q 159,289.5 122,311.5 L 95,339.5 L 129,320.5 Q 163,299.5 173,251.5 Z M 387,83.5 C 354,102.5 309,94.5 268,129.5 L 228,174.5 L 251,207.5 C 267,176.5 307,172.5 334,155.5 C 363,136.5 376,111.5 387,83.5 Z M 368,129.5 Q 355,161.5 343,180.5 C 327,205.5 297,213.5 257,210.5 L 274,180.5 L 286,183.5 Q 325,180.5 345,157.5 Q 358,144.5 368,129.5 Z M 275,76.5 Q 242,93.5 221,142.5 L 241,122.5 Q 255,98.5 275,76.5 Z M 245,223.5 C 302,218.5 345,247.5 363,319.5 Q 345,304.5 311,291.5 C 281,279.5 258,258.5 245,223.5 Z M 243,251.5 Q 257,289.5 294,311.5 L 321,339.5 L 287,320.5 Q 253,299.5 243,251.5 Z M 195,283.5 L 208,297.5 L 221,283.5 L 208,328.5 Z"/>
+    <path fill="#f59e0b" d="M 208,145.5 C 215,176.5 221,193.5 247,205.5 C 224,216.5 216,235.5 208,276.5 C 200,235.5 192,216.5 169,205.5 C 195,193.5 201,176.5 208,145.5 Z"/>
+  </g>
+
+  <rect x="22" y="24" width="52" height="52" rx="15" fill="#ffffff" stroke="#99f6e4" stroke-width="1.3"/>
+  <g transform="translate(26.5, 29) scale(0.103)">
+    <path fill="url(#menghua_tempo_l_wg)" d="M 29,83.5 C 62,102.5 107,94.5 148,129.5 L 188,174.5 L 165,207.5 C 149,176.5 109,172.5 82,155.5 C 53,136.5 40,111.5 29,83.5 Z M 48,129.5 Q 61,161.5 73,180.5 C 89,205.5 119,213.5 159,210.5 L 142,180.5 L 130,183.5 Q 91,180.5 71,157.5 Q 58,144.5 48,129.5 Z M 141,76.5 Q 174,93.5 195,142.5 L 175,122.5 Q 161,98.5 141,76.5 Z M 171,223.5 C 114,218.5 71,247.5 53,319.5 Q 71,304.5 105,291.5 C 135,279.5 158,258.5 171,223.5 Z M 173,251.5 Q 159,289.5 122,311.5 L 95,339.5 L 129,320.5 Q 163,299.5 173,251.5 Z M 387,83.5 C 354,102.5 309,94.5 268,129.5 L 228,174.5 L 251,207.5 C 267,176.5 307,172.5 334,155.5 C 363,136.5 376,111.5 387,83.5 Z M 368,129.5 Q 355,161.5 343,180.5 C 327,205.5 297,213.5 257,210.5 L 274,180.5 L 286,183.5 Q 325,180.5 345,157.5 Q 358,144.5 368,129.5 Z M 275,76.5 Q 242,93.5 221,142.5 L 241,122.5 Q 255,98.5 275,76.5 Z M 245,223.5 C 302,218.5 345,247.5 363,319.5 Q 345,304.5 311,291.5 C 281,279.5 258,258.5 245,223.5 Z M 243,251.5 Q 257,289.5 294,311.5 L 321,339.5 L 287,320.5 Q 253,299.5 243,251.5 Z M 195,283.5 L 208,297.5 L 221,283.5 L 208,328.5 Z"/>
+    <path fill="#f59e0b" d="M 208,145.5 C 215,176.5 221,193.5 247,205.5 C 224,216.5 216,235.5 208,276.5 C 200,235.5 192,216.5 169,205.5 C 195,193.5 201,176.5 208,145.5 Z"/>
+  </g>
+
+  <!-- Title & category pill -->
+  <text x="90" y="42" fill="#0f172a" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18.5" font-weight="700" letter-spacing="0.2">menghua-tempo</text>
+  <rect x="236.7" y="25" width="122.8" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.88" stroke="#99f6e4" stroke-width="1.1"/>
+  <text x="298.1" y="39.2" text-anchor="middle" fill="#0f766e" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="600">梦华萤律 · 主力推荐</text>
+
+  <!-- Right-top release & download pills -->
+  <rect x="740.0" y="24" width="54.0" height="22" rx="11" fill="#0f9d8a" stroke="#0f9d8a" stroke-width="1"/>
+  <text x="767.0" y="38.8" text-anchor="middle" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="700">V3.5.2</text>
+  <rect x="802.0" y="24" width="56.0" height="22" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="830.0" y="38.8" text-anchor="middle" fill="#047857" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="600">1.4k ↓</text>
+
+  <!-- Bilingual description -->
+  <text x="90" y="66.5" fill="#334155" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="400">All-in-one OPLUS/OnePlus charging &amp; tuning suite: 5-KMI cvchg.ko, pure-std Rust daemon, WebUI &amp; App</text>
+  <text x="90" y="86.5" fill="#475569" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="400">欧加系恒压控充与系统调校主力模块（一加 Ace 5 Pro 深度定制，日常装这一个就够）</text>
+
+  <!-- Tech stack pills -->
+  <g font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="600">
+    <rect x="90.0" y="99" width="52.0" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.86" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="100.5" cy="109.5" r="3.2" fill="#f97316"/>
+    <text x="108.5" y="113.2" fill="#334155">Rust</text>
+    <rect x="149.0" y="99" width="85.6" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.86" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="159.5" cy="109.5" r="3.2" fill="#eab308"/>
+    <text x="167.5" y="113.2" fill="#334155">C (Kernel)</text>
+    <rect x="241.6" y="99" width="52.0" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.86" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="252.1" cy="109.5" r="3.2" fill="#f59e0b"/>
+    <text x="260.1" y="113.2" fill="#334155">Java</text>
+    <rect x="300.6" y="99" width="58.5" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.86" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="311.1" cy="109.5" r="3.2" fill="#0ea5e9"/>
+    <text x="319.1" y="113.2" fill="#334155">WebUI</text>
+  </g>
+
+  <text x="858.0" y="113" text-anchor="end" fill="#0f766e" fill-opacity="0.82" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="600">View Repo →</text>
+</svg>

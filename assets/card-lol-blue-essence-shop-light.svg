@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="132" viewBox="0 0 880 132" fill="none">
+  <defs>
+    <linearGradient id="lol_blue_essence_shop_l_bg" x1="0" y1="0" x2="880" y2="132" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#eff6ff"/><stop offset="0.52" stop-color="#e0f2fe"/><stop offset="1" stop-color="#fefce8"/></linearGradient>
+    <radialGradient id="lol_blue_essence_shop_l_g1" cx="760" cy="40" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0284c7" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lol_blue_essence_shop_l_g2" cx="120" cy="120" r="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lol_blue_essence_shop_l_gem" x1="34" y1="30" x2="62" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e0f2fe"/><stop offset="0.45" stop-color="#38bdf8"/><stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="130" rx="20" fill="url(#lol_blue_essence_shop_l_bg)" stroke="#93c5fd" stroke-width="1.35"/>
+  <rect x="1" y="1" width="878" height="130" rx="20" fill="url(#lol_blue_essence_shop_l_g1)"/>
+  <rect x="1" y="1" width="878" height="130" rx="20" fill="url(#lol_blue_essence_shop_l_g2)"/>
+
+  <g stroke="#d97706" stroke-opacity="0.2" stroke-width="1.2">
+    <polygon points="802,16 846,66 802,116 758,66"/>
+    <polygon points="802,28 834,66 802,104 770,66" stroke="#0284c7" stroke-opacity="0.22"/>
+  </g>
+  <polygon points="802,42 820,66 802,90 784,66" fill="url(#lol_blue_essence_shop_l_gem)" fill-opacity="0.16"/>
+
+  <rect x="22" y="24" width="52" height="52" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+  <polygon points="48,31 61,50 48,69 35,50" fill="url(#lol_blue_essence_shop_l_gem)" stroke="#d97706" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="48,37 54,50 48,63 42,50" fill="#ffffff" fill-opacity="0.35"/>
+
+  <!-- Title & category pill -->
+  <text x="90" y="42" fill="#0c2340" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18.5" font-weight="700" letter-spacing="0.2">lol-blue-essence-shop</text>
+  <rect x="307.4" y="25" width="134.2" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.88" stroke="#fcd34d" stroke-width="1.1"/>
+  <text x="374.5" y="39.2" text-anchor="middle" fill="#b45309" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="600">海克斯蓝粹 · 桌面工具</text>
+
+  <!-- Right-top release & download pills -->
+  <rect x="740.0" y="24" width="54.0" height="22" rx="11" fill="#0369a1" stroke="#0369a1" stroke-width="1"/>
+  <text x="767.0" y="38.8" text-anchor="middle" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="700">v2.8.5</text>
+  <rect x="802.0" y="24" width="56.0" height="22" rx="11" fill="#ffffff" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1"/>
+  <text x="830.0" y="38.8" text-anchor="middle" fill="#0369a1" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="600">134 ↓</text>
+
+  <!-- Bilingual description -->
+  <text x="90" y="66.5" fill="#1e3a5f" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="400">Portable Windows helper for LoL CN Blue Essence Emporium batch shopping &amp; loot-box opening via LCU</text>
+  <text x="90" y="86.5" fill="#475569" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="400">英雄联盟国服蓝色精粹商店批量购买与神秘盲盒一键开箱工具（道聚城 + LCU 双通道）</text>
+
+  <!-- Tech stack pills -->
+  <g font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="600">
+    <rect x="90.0" y="99" width="64.5" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.88" stroke="#bfdbfe" stroke-width="1"/>
+    <circle cx="100.5" cy="109.5" r="3.2" fill="#3b82f6"/>
+    <text x="108.5" y="113.2" fill="#1e3a5f">Python</text>
+    <rect x="161.5" y="99" width="69.2" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.88" stroke="#bfdbfe" stroke-width="1"/>
+    <circle cx="172.0" cy="109.5" r="3.2" fill="#10b981"/>
+    <text x="180.0" y="113.2" fill="#1e3a5f">PySide6</text>
+    <rect x="237.8" y="99" width="69.5" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.88" stroke="#bfdbfe" stroke-width="1"/>
+    <circle cx="248.3" cy="109.5" r="3.2" fill="#ef4444"/>
+    <text x="256.3" y="113.2" fill="#1e3a5f">LCU API</text>
+    <rect x="314.2" y="99" width="70.1" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.88" stroke="#bfdbfe" stroke-width="1"/>
+    <circle cx="324.7" cy="109.5" r="3.2" fill="#0ea5e9"/>
+    <text x="332.7" y="113.2" fill="#1e3a5f">Windows</text>
+  </g>
+
+  <text x="858.0" y="113" text-anchor="end" fill="#0369a1" fill-opacity="0.82" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="600">View Repo →</text>
+</svg>
