@@ -43,9 +43,9 @@
   <tbody>
     <tr>
       <td>
-        <b>🎮 <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance">小新平板 Pro GT 视效增强</a>（MagicOS 10 移植版）</b>&nbsp;&nbsp;<a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/releases/latest"><img align="absmiddle" height="18" src="https://img.shields.io/github/v/release/Menghua-ovo/tb710fu-magicos10-gpp-enhance?style=flat-square&label=&color=0969da&cacheSeconds=300" alt="Release" /></a><br />
-        面向联想 <code>TB710FU</code>（MagicOS 10 移植包）：全游戏高通原生超分、硬件光流插帧、感知 HDR 与 B 站 / PiliPlus / 荣耀视频超分补帧（零游戏进程注入）。<br />
-        <sub><a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/blob/main/README_CN.md#%E6%B8%B8%E6%88%8F%E7%AE%A1%E5%AE%B6-hook-%E7%95%8C%E9%9D%A2%E4%B8%8E%E5%AE%9E%E6%9C%BA%E6%8F%92%E5%B8%A7%E6%95%88%E6%9E%9C">实机界面与 120fps 插帧</a> · <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/blob/main/README_CN.md#%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B">快速上手</a> · <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/blob/main/README_CN.md">中文说明</a> · <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance">English</a> · <b><a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/releases/latest">下载最新版</a></b></sub>
+        <b>🎮 <a href="https://github.com/Menghua-ovo/tb710fu-magicos-gpp-enhance">小新平板 Pro GT 视效增强</a>（MagicOS 10 / 11 移植版）</b>&nbsp;&nbsp;<a href="https://github.com/Menghua-ovo/tb710fu-magicos-gpp-enhance/releases/latest"><img align="absmiddle" height="18" src="https://img.shields.io/github/v/release/Menghua-ovo/tb710fu-magicos-gpp-enhance?style=flat-square&label=&color=0969da&cacheSeconds=300" alt="Release" /></a><br />
+        面向联想 <code>TB710FU</code>（MagicOS 10 / 11 移植包）：全游戏高通原生超分、硬件光流插帧、感知 HDR 与 B 站 / PiliPlus / 荣耀视频超分补帧（零游戏进程注入）。<br />
+        <sub><a href="https://github.com/Menghua-ovo/tb710fu-magicos-gpp-enhance/blob/main/README_CN.md#%E6%B8%B8%E6%88%8F%E7%AE%A1%E5%AE%B6-hook-%E7%95%8C%E9%9D%A2%E4%B8%8E%E5%AE%9E%E6%9C%BA%E6%8F%92%E5%B8%A7%E6%95%88%E6%9E%9C">实机界面与 120fps 插帧</a> · <a href="https://github.com/Menghua-ovo/tb710fu-magicos-gpp-enhance/blob/main/README_CN.md#%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B">快速上手</a> · <a href="https://github.com/Menghua-ovo/tb710fu-magicos-gpp-enhance/blob/main/README_CN.md">中文说明</a> · <a href="https://github.com/Menghua-ovo/tb710fu-magicos-gpp-enhance">English</a> · <b><a href="https://github.com/Menghua-ovo/tb710fu-magicos-gpp-enhance/releases/latest">下载最新版</a></b></sub>
       </td>
     </tr>
   </tbody>
