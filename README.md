@@ -86,11 +86,21 @@
 </p>
 
 <details>
-<summary><b>Archived & Research Projects (3)</b></summary>
+<summary>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-archived-dark.svg" />
+    <img src="assets/section-archived-light.svg" height="26" align="absmiddle" alt="Archived &amp; Research Projects · 历史与研究归档 (3)" />
+  </picture>
+</summary>
 
-- [**Ace5Pro-Touch-Module**](https://github.com/Menghua-ovo/Ace5Pro-Touch-Module) — Early standalone touch sampling rate module, merged into [**menghua-tempo**](https://github.com/Menghua-ovo/menghua-tempo) / 早期独立触控模块，功能已并入梦华萤律。
-- [**ace5pro-dtbo-charging-tweaker**](https://github.com/Menghua-ovo/ace5pro-dtbo-charging-tweaker) — Early charging-only DTBO tweaker, superseded by [**ace5pro-dtbo-tweaker**](https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker) / 早期仅充电 DTBO 工具，已由萤律 DTBO 接替。
-- [**ace5pro-pps5a-ko**](https://github.com/Menghua-ovo/ace5pro-pps5a-ko) — Reversible 5A PPS kernel PoC archive; use [**menghua-tempo**](https://github.com/Menghua-ovo/menghua-tempo) for daily 55W PPS without modifying DTBO / 免改 DTBO 5A PPS 内核机理研究归档，日常请直接使用梦华萤律。
+<br />
+
+- [**Ace5Pro-Touch-Module**](https://github.com/Menghua-ovo/Ace5Pro-Touch-Module) — Early standalone touch sampling rate module, merged into [**menghua-tempo**](https://github.com/Menghua-ovo/menghua-tempo).<br />
+  早期独立触控采样率模块，功能已完整并入梦华萤律。
+- [**ace5pro-dtbo-charging-tweaker**](https://github.com/Menghua-ovo/ace5pro-dtbo-charging-tweaker) — Early charging-only DTBO tweaker, superseded by [**ace5pro-dtbo-tweaker**](https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker).<br />
+  早期仅充电 DTBO 工具，已由萤律 DTBO 全面接替。
+- [**ace5pro-pps5a-ko**](https://github.com/Menghua-ovo/ace5pro-pps5a-ko) — Reversible 5A PPS kernel PoC archive; use [**menghua-tempo**](https://github.com/Menghua-ovo/menghua-tempo) for daily 55W PPS without modifying DTBO.<br />
+  免改 DTBO 5A PPS 内核机理研究归档，日常请直接使用梦华萤律。
 
 </details>
 
