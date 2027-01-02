@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="248" viewBox="0 0 680 248" fill="none">
   <defs>
-    <linearGradient id="hero_d_bg" x1="0" y1="0" x2="880" y2="310" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#081226"/><stop offset="0.55" stop-color="#0d213a"/><stop offset="1" stop-color="#0b2a34"/></linearGradient>
-    <radialGradient id="hero_d_g1" cx="720" cy="88" r="230" gradientUnits="userSpaceOnUse">
+    <linearGradient id="hero_d_bg" x1="0" y1="0" x2="680" y2="248" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#081226"/><stop offset="0.55" stop-color="#0d213a"/><stop offset="1" stop-color="#0b2a34"/></linearGradient>
+    <radialGradient id="hero_d_g1" cx="560" cy="68" r="195" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#14b8a6" stop-opacity="0.22"/>
       <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="hero_d_g2" cx="810" cy="36" r="170" gradientUnits="userSpaceOnUse">
+    <radialGradient id="hero_d_g2" cx="630" cy="28" r="145" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#f59e0b" stop-opacity="0.22"/>
       <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
     </radialGradient>
@@ -14,65 +14,54 @@
     </linearGradient>
   </defs>
 
-  <!-- Outer hero card -->
-  <rect x="1" y="1" width="878" height="308" rx="24" fill="url(#hero_d_bg)" stroke="#1e4e68" stroke-width="1.5"/>
-  <rect x="1" y="1" width="878" height="308" rx="24" fill="url(#hero_d_g1)"/>
-  <rect x="1" y="1" width="878" height="308" rx="24" fill="url(#hero_d_g2)"/>
+  <!-- Outer aurora card -->
+  <rect x="1" y="1" width="678" height="246" rx="22" fill="url(#hero_d_bg)" stroke="#1e4e68" stroke-width="1.5"/>
+  <rect x="1" y="1" width="678" height="246" rx="22" fill="url(#hero_d_g1)"/>
+  <rect x="1" y="1" width="678" height="246" rx="22" fill="url(#hero_d_g2)"/>
 
   <!-- Subtle aurora orbit arcs & watermark -->
-  <path d="M 560,180 C 615,82 720,34 868,42" stroke="#5eead4" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="5 5"/>
-  <path d="M 605,184 C 660,108 748,70 872,82" stroke="#fbbf24" stroke-opacity="0.22" stroke-width="1.2"/>
-  <g transform="translate(650, -30) scale(0.62)" opacity="0.14">
+  <path d="M 410,140 C 460,56 548,20 670,28" stroke="#5eead4" stroke-opacity="0.18" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <path d="M 450,144 C 500,76 575,48 672,58" stroke="#fbbf24" stroke-opacity="0.22" stroke-width="1.1"/>
+  <g transform="translate(476, -34) scale(0.54)" opacity="0.13">
     <path fill="url(#hero_d_wg)" d="M 29,83.5 C 62,102.5 107,94.5 148,129.5 L 188,174.5 L 165,207.5 C 149,176.5 109,172.5 82,155.5 C 53,136.5 40,111.5 29,83.5 Z M 48,129.5 Q 61,161.5 73,180.5 C 89,205.5 119,213.5 159,210.5 L 142,180.5 L 130,183.5 Q 91,180.5 71,157.5 Q 58,144.5 48,129.5 Z M 141,76.5 Q 174,93.5 195,142.5 L 175,122.5 Q 161,98.5 141,76.5 Z M 171,223.5 C 114,218.5 71,247.5 53,319.5 Q 71,304.5 105,291.5 C 135,279.5 158,258.5 171,223.5 Z M 173,251.5 Q 159,289.5 122,311.5 L 95,339.5 L 129,320.5 Q 163,299.5 173,251.5 Z M 387,83.5 C 354,102.5 309,94.5 268,129.5 L 228,174.5 L 251,207.5 C 267,176.5 307,172.5 334,155.5 C 363,136.5 376,111.5 387,83.5 Z M 368,129.5 Q 355,161.5 343,180.5 C 327,205.5 297,213.5 257,210.5 L 274,180.5 L 286,183.5 Q 325,180.5 345,157.5 Q 358,144.5 368,129.5 Z M 275,76.5 Q 242,93.5 221,142.5 L 241,122.5 Q 255,98.5 275,76.5 Z M 245,223.5 C 302,218.5 345,247.5 363,319.5 Q 345,304.5 311,291.5 C 281,279.5 258,258.5 245,223.5 Z M 243,251.5 Q 257,289.5 294,311.5 L 321,339.5 L 287,320.5 Q 253,299.5 243,251.5 Z M 195,283.5 L 208,297.5 L 221,283.5 L 208,328.5 Z"/>
     <path fill="#fbbf24" d="M 208,145.5 C 215,176.5 221,193.5 247,205.5 C 224,216.5 216,235.5 208,276.5 C 200,235.5 192,216.5 169,205.5 C 195,193.5 201,176.5 208,145.5 Z"/>
   </g>
 
   <!-- Crisp foreground Firefly emblem on top-right -->
-  <g transform="translate(718, 22) scale(0.30)" opacity="0.94">
+  <g transform="translate(550, 9) scale(0.24)" opacity="0.95">
     <path fill="url(#hero_d_wg)" d="M 29,83.5 C 62,102.5 107,94.5 148,129.5 L 188,174.5 L 165,207.5 C 149,176.5 109,172.5 82,155.5 C 53,136.5 40,111.5 29,83.5 Z M 48,129.5 Q 61,161.5 73,180.5 C 89,205.5 119,213.5 159,210.5 L 142,180.5 L 130,183.5 Q 91,180.5 71,157.5 Q 58,144.5 48,129.5 Z M 141,76.5 Q 174,93.5 195,142.5 L 175,122.5 Q 161,98.5 141,76.5 Z M 171,223.5 C 114,218.5 71,247.5 53,319.5 Q 71,304.5 105,291.5 C 135,279.5 158,258.5 171,223.5 Z M 173,251.5 Q 159,289.5 122,311.5 L 95,339.5 L 129,320.5 Q 163,299.5 173,251.5 Z M 387,83.5 C 354,102.5 309,94.5 268,129.5 L 228,174.5 L 251,207.5 C 267,176.5 307,172.5 334,155.5 C 363,136.5 376,111.5 387,83.5 Z M 368,129.5 Q 355,161.5 343,180.5 C 327,205.5 297,213.5 257,210.5 L 274,180.5 L 286,183.5 Q 325,180.5 345,157.5 Q 358,144.5 368,129.5 Z M 275,76.5 Q 242,93.5 221,142.5 L 241,122.5 Q 255,98.5 275,76.5 Z M 245,223.5 C 302,218.5 345,247.5 363,319.5 Q 345,304.5 311,291.5 C 281,279.5 258,258.5 245,223.5 Z M 243,251.5 Q 257,289.5 294,311.5 L 321,339.5 L 287,320.5 Q 253,299.5 243,251.5 Z M 195,283.5 L 208,297.5 L 221,283.5 L 208,328.5 Z"/>
     <path fill="#fbbf24" d="M 208,145.5 C 215,176.5 221,193.5 247,205.5 C 224,216.5 216,235.5 208,276.5 C 200,235.5 192,216.5 169,205.5 C 195,193.5 201,176.5 208,145.5 Z"/>
   </g>
-  <circle cx="702" cy="48" r="2.5" fill="#fbbf24" fill-opacity="0.72"/>
-  <circle cx="846" cy="122" r="2.2" fill="#5eead4" fill-opacity="0.72"/>
-  <circle cx="680" cy="126" r="1.8" fill="#38bdf8" fill-opacity="0.58"/>
+  <circle cx="542" cy="30" r="2.3" fill="#fbbf24" fill-opacity="0.72"/>
+  <circle cx="654" cy="86" r="2.0" fill="#5eead4" fill-opacity="0.72"/>
 
-  <!-- Preserved top banner typography & 4 capability pills -->
-  <text x="40" y="56" fill="#f8fafc" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="700" letter-spacing="0.3">梦华 · Menghua-ovo</text>
-  <text x="40" y="88" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="400">Android Root 模块与 Windows 工具开发者 ｜ 代表作：梦华萤律（Menghua Tempo）</text>
-  <g font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.4" font-weight="600">
-    <rect x="40.0" y="114" width="141.0" height="28" rx="14" fill="#0f2942" fill-opacity="0.86" stroke="#235a78" stroke-width="1.1"/>
-    <text x="110.5" y="132" text-anchor="middle" fill="#99f6e4">梦华萤律 · 欧加系控充</text>
-    <rect x="190.0" y="114" width="149.5" height="28" rx="14" fill="#0f2942" fill-opacity="0.86" stroke="#235a78" stroke-width="1.1"/>
-    <text x="264.7" y="132" text-anchor="middle" fill="#99f6e4">Rust + 5-KMI 内核钩子</text>
-    <rect x="348.5" y="114" width="153.6" height="28" rx="14" fill="#0f2942" fill-opacity="0.86" stroke="#235a78" stroke-width="1.1"/>
-    <text x="425.2" y="132" text-anchor="middle" fill="#99f6e4">萤律 DTBO · ZRAM 侧载</text>
-    <rect x="511.0" y="114" width="134.7" height="28" rx="14" fill="#0f2942" fill-opacity="0.86" stroke="#235a78" stroke-width="1.1"/>
-    <text x="578.4" y="132" text-anchor="middle" fill="#99f6e4">TB710FU &amp; PC 工具</text>
-  </g>
+  <!-- Top hero typography -->
+  <text x="28" y="49" fill="#f8fafc" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="27.5" font-weight="700" letter-spacing="0.2">梦华 · Menghua-ovo</text>
+  <text x="28" y="79" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="400">Android Root 模块与 Windows 工具作者 · 梦华萤律</text>
 
-  <!-- Embedded glass sub-card (大卡套小卡: bilingual bio + tech stack pills) -->
-  <rect x="26" y="162" width="828" height="128" rx="18" fill="#0b2238" fill-opacity="0.80" stroke="#1f4f6e" stroke-width="1.2"/>
-  <text x="46" y="191" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.8" font-weight="400">Independent Android low-level developer &amp; Windows utility maker — OPLUS/OnePlus charging, kernel modules, DTBO &amp; graphics.</text>
-  <text x="46" y="214" fill="#94a3b8" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="400">独立 Android 底层模块与 Windows 桌面小工具作者，专注欧加 / 一加恒压控充、Linux 内核模块、DTBO 硬件调校与高通图形管线增强。</text>
-  <line x1="46" y1="234" x2="834" y2="234" stroke="#193e59" stroke-width="1.1"/>
-  <g font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="600">
-    <rect x="46.0" y="251" width="62.0" height="24" rx="12" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
-    <circle cx="58.0" cy="263" r="3.4" fill="#f97316"/>
-    <text x="67.0" y="267" fill="#e2e8f0">Rust</text>
-    <rect x="116.0" y="251" width="126.9" height="24" rx="12" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
-    <circle cx="128.0" cy="263" r="3.4" fill="#eab308"/>
-    <text x="137.0" y="267" fill="#e2e8f0">C / Linux Kernel</text>
-    <rect x="250.9" y="251" width="118.0" height="24" rx="12" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
-    <circle cx="262.9" cy="263" r="3.4" fill="#22c55e"/>
-    <text x="271.9" y="267" fill="#e2e8f0">Android / Java</text>
-    <rect x="376.9" y="251" width="73.8" height="24" rx="12" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
-    <circle cx="388.9" cy="263" r="3.4" fill="#3b82f6"/>
-    <text x="397.9" y="267" fill="#e2e8f0">Python</text>
-    <rect x="458.7" y="251" width="86.2" height="24" rx="12" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
-    <circle cx="470.7" cy="263" r="3.4" fill="#14b8a6"/>
-    <text x="479.7" y="267" fill="#e2e8f0">KernelSU</text>
-    <rect x="552.9" y="251" width="66.5" height="24" rx="12" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
-    <circle cx="564.9" cy="263" r="3.4" fill="#0ea5e9"/>
-    <text x="573.9" y="267" fill="#e2e8f0">WebUI</text>
+  <!-- Embedded glass sub-card (大卡套小卡: bilingual bio + enlarged stack pills) -->
+  <rect x="22" y="102" width="636" height="128" rx="16" fill="#0b2238" fill-opacity="0.82" stroke="#1f4f6e" stroke-width="1.2"/>
+  <text x="40" y="132" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="400">OPLUS/OnePlus charging, Linux kernel modules, DTBO &amp; Qualcomm graphics.</text>
+  <text x="40" y="158" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13.8" font-weight="500">专注欧加/一加恒压控充、Linux 内核模块、DTBO 硬件破限与高通画质增强。</text>
+  <line x1="40" y1="174" x2="640" y2="174" stroke="#193e59" stroke-width="1.1"/>
+  <g font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="600">
+    <rect x="40.0" y="189" width="63.4" height="27" rx="13.5" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
+    <circle cx="52.5" cy="202.5" r="3.6" fill="#f97316"/>
+    <text x="62.0" y="207.0" fill="#e2e8f0">Rust</text>
+    <rect x="111.4" y="189" width="97.5" height="27" rx="13.5" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
+    <circle cx="123.9" cy="202.5" r="3.6" fill="#eab308"/>
+    <text x="133.4" y="207.0" fill="#e2e8f0">C / Kernel</text>
+    <rect x="216.9" y="189" width="128.0" height="27" rx="13.5" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
+    <circle cx="229.4" cy="202.5" r="3.6" fill="#22c55e"/>
+    <text x="238.9" y="207.0" fill="#e2e8f0">Android / Java</text>
+    <rect x="352.9" y="189" width="78.6" height="27" rx="13.5" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
+    <circle cx="365.4" cy="202.5" r="3.6" fill="#3b82f6"/>
+    <text x="374.9" y="207.0" fill="#e2e8f0">Python</text>
+    <rect x="439.5" y="189" width="92.5" height="27" rx="13.5" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
+    <circle cx="452.0" cy="202.5" r="3.6" fill="#14b8a6"/>
+    <text x="461.5" y="207.0" fill="#e2e8f0">KernelSU</text>
+    <rect x="540.0" y="189" width="70.5" height="27" rx="13.5" fill="#0f2942" fill-opacity="0.92" stroke="#235272" stroke-width="1"/>
+    <circle cx="552.5" cy="202.5" r="3.6" fill="#0ea5e9"/>
+    <text x="562.0" y="207.0" fill="#e2e8f0">WebUI</text>
   </g>
 </svg>

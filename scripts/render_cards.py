@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render custom-themed light/dark SVG hero, section pills, project cards & footer for Menghua-ovo."""
+"""Render mobile-friendly light/dark SVG hero, section pills, project cards & footer for Menghua-ovo."""
 
 from __future__ import annotations
 
@@ -44,7 +44,7 @@ WING_CORE = (
 
 HERO_STACKS: list[tuple[str, str]] = [
     ("Rust", "#f97316"),
-    ("C / Linux Kernel", "#eab308"),
+    ("C / Kernel", "#eab308"),
     ("Android / Java", "#22c55e"),
     ("Python", "#3b82f6"),
     ("KernelSU", "#14b8a6"),
@@ -54,19 +54,19 @@ HERO_STACKS: list[tuple[str, str]] = [
 SECTIONS: list[dict[str, Any]] = [
     {
         "slug": "featured",
-        "text": "Featured Projects · 精选开源项目",
+        "text": "Featured · 精选开源项目",
         "style": "tempo",
         "icon": "wing",
     },
     {
         "slug": "android",
-        "text": "Android Kernel & Power · 欧加 / 一加底层与控充",
+        "text": "Android Kernel · 欧加与一加底层",
         "style": "tempo",
         "icon": "wing",
     },
     {
         "slug": "utilities",
-        "text": "Tablet & Desktop Utilities · 平板画质与桌面工具",
+        "text": "Tablet & Desktop · 平板与桌面",
         "style": "cool",
         "icon": "diamond",
     },
@@ -78,9 +78,9 @@ PROJECTS: list[dict[str, Any]] = [
         "repo": "menghua-tempo",
         "theme": "tempo",
         "title": "menghua-tempo",
-        "tag_pill": "梦华萤律 · 主力推荐",
-        "desc_en": "All-in-one OPLUS/OnePlus charging & tuning suite: 5-KMI cvchg.ko, pure-std Rust daemon & App",
-        "desc_zh": "欧加系恒压控充与系统调校主力模块（一加 Ace 5 Pro 深度定制，日常装这一个就够）",
+        "tag_pill": "梦华萤律 · 主力",
+        "desc_en": "All-in-one OPLUS charging & tuning: 5-KMI cvchg.ko, Rust daemon & App",
+        "desc_zh": "欧加系恒压控充与调校主力模块（Ace 5 Pro 深度定制，日常必装）",
         "stacks": [
             ("Rust", "#f97316"),
             ("C (Kernel)", "#eab308"),
@@ -88,16 +88,16 @@ PROJECTS: list[dict[str, Any]] = [
             ("WebUI", "#0ea5e9"),
         ],
         "fallback_ver": "V3.5.2",
-        "fallback_dl": 1431,
+        "fallback_dl": 1435,
     },
     {
         "slug": "ace5pro-dtbo-tweaker",
         "repo": "ace5pro-dtbo-tweaker",
         "theme": "dtbo_manga",
         "title": "ace5pro-dtbo-tweaker",
-        "tag_pill": "萤律 DTBO · 进阶可选",
-        "desc_en": "Offline on-device DTBO unlocker for Ace 5 Pro: 5A PPS, 7A UFCS & ADFR ≤144 / AD296 218 Hz OC",
-        "desc_zh": "一加 Ace 5 Pro 离线硬件破限工坊（5A PPS / 7A UFCS / 双模高刷超频，刷后严禁回锁 BL）",
+        "tag_pill": "萤律 DTBO · 进阶",
+        "desc_en": "Offline Ace 5 Pro DTBO unlocker: 5A PPS, 7A UFCS & 144/218 Hz OC",
+        "desc_zh": "Ace 5 Pro 离线硬件破限（5A PPS / 7A UFCS / 双模高刷，禁回锁 BL）",
         "stacks": [
             ("Android", "#22c55e"),
             ("DTBO", "#e11d48"),
@@ -112,9 +112,9 @@ PROJECTS: list[dict[str, Any]] = [
         "repo": "ace5pro-lz4kds-zram",
         "theme": "lz4kds_chip",
         "title": "ace5pro-lz4kds-zram",
-        "tag_pill": "独立侧载 · 纯开源 CI",
-        "desc_en": "Standalone pure-source KernelSU preinit LZ4KDS + SDDC ZRAM module for Ace 5 Pro (ColorOS 15–17)",
-        "desc_zh": "Ace 5 Pro 独立纯开源 LZ4KDS + SDDC 内存压缩模块（与梦华萤律内置方案二选一）",
+        "tag_pill": "独立侧载 · 纯开源",
+        "desc_en": "Standalone pure-source KernelSU preinit LZ4KDS + SDDC ZRAM (C15–17)",
+        "desc_zh": "Ace 5 Pro 独立纯开源 LZ4KDS 内存压缩模块（与梦华萤律二选一）",
         "stacks": [
             ("C (Kernel)", "#eab308"),
             ("KernelSU", "#14b8a6"),
@@ -129,9 +129,9 @@ PROJECTS: list[dict[str, Any]] = [
         "repo": "tb710fu-magicos10-gpp-enhance",
         "theme": "tb710_apple",
         "title": "tb710fu-magicos10-gpp-enhance",
-        "tag_pill": "平板画质 · HDR",
-        "desc_en": "Systemless Qualcomm G-FRC interpolation, GLES 3.2 SGSR upscaling & FP32 HDR for Xiaoxin Pad Pro GT",
-        "desc_zh": "联想小新平板 Pro GT（TB710FU / MagicOS 10）原生超分、插帧与 HDR/VPP 视效增强模块",
+        "tag_pill": "平板 HDR",
+        "desc_en": "Systemless Qualcomm SGSR, HTP G-FRC & FP32 HDR for Xiaoxin Pad Pro GT",
+        "desc_zh": "小新平板 Pro GT 原生高通超分、硬件插帧与 HDR/VPP 视效增强",
         "stacks": [
             ("C / NDK", "#64748b"),
             ("GLES 3.2", "#0071e3"),
@@ -146,9 +146,9 @@ PROJECTS: list[dict[str, Any]] = [
         "repo": "lol-blue-essence-shop",
         "theme": "lol_hextech",
         "title": "lol-blue-essence-shop",
-        "tag_pill": "海克斯蓝粹 · 桌面工具",
-        "desc_en": "Portable Windows helper for LoL CN Blue Essence Emporium batch shopping & loot-box opening",
-        "desc_zh": "英雄联盟国服蓝色精粹商店批量购买与神秘盲盒一键开箱工具（道聚城 + LCU 双通道）",
+        "tag_pill": "海克斯 · 桌面工具",
+        "desc_en": "Portable Windows helper for LoL CN Blue Essence shopping & chest opener",
+        "desc_zh": "LOL 国服蓝色精粹商店双通道批量购与盲盒一键开箱桌面工具",
         "stacks": [
             ("Python", "#3b82f6"),
             ("PySide6", "#10b981"),
@@ -170,7 +170,7 @@ def est_px(text: str, font_size: float) -> float:
             w += 1.04
         elif ch in " ilI.,:;!'|/·":
             w += 0.36
-        elif ch in "()-_+=<>":
+        elif ch in "()-_+=<>–—":
             w += 0.48
         elif ch in "MW@#%&":
             w += 0.82
@@ -213,7 +213,7 @@ def fetch_release_stats(repo: str, token: str | None) -> tuple[str | None, int |
 
 
 def render_profile_hero(mode: str) -> str:
-    """Top nested hero card: preserves original banner + embedded glass intro & stack sub-card."""
+    """Top nested hero card (680x248): mobile-first large typography + embedded glass sub-card."""
     dark = mode == "dark"
     pid = f"hero_{mode[0]}_"
     if not dark:
@@ -223,12 +223,11 @@ def render_profile_hero(mode: str) -> str:
         w1, w2, core = "#14b8a6", "#0284c7", "#f59e0b"
         arc1, arc2 = "#0d9488", "#f59e0b"
         title_fg, sub_fg = "#0f172a", "#334155"
-        cap_bg, cap_stroke, cap_fg = "#ffffff", "#99f6e4", "#0f766e"
-        inner_bg, inner_op, inner_stroke = "#ffffff", "0.78", "#99f6e4"
+        inner_bg, inner_op, inner_stroke = "#ffffff", "0.80", "#99f6e4"
         div_stroke = "#ccfbf1"
-        en_fg, zh_fg = "#334155", "#475569"
+        en_fg, zh_fg = "#334155", "#1e293b"
         st_bg, st_stroke, st_fg = "#ffffff", "#cbd5e1", "#1e293b"
-        wm_op, fg_op = "0.11", "0.88"
+        wm_op, fg_op = "0.10", "0.90"
     else:
         bg_stops = '<stop offset="0" stop-color="#081226"/><stop offset="0.55" stop-color="#0d213a"/><stop offset="1" stop-color="#0b2a34"/>'
         stroke = "#1e4e68"
@@ -236,56 +235,46 @@ def render_profile_hero(mode: str) -> str:
         w1, w2, core = "#5eead4", "#38bdf8", "#fbbf24"
         arc1, arc2 = "#5eead4", "#fbbf24"
         title_fg, sub_fg = "#f8fafc", "#cbd5e1"
-        cap_bg, cap_stroke, cap_fg = "#0f2942", "#235a78", "#99f6e4"
-        inner_bg, inner_op, inner_stroke = "#0b2238", "0.80", "#1f4f6e"
+        inner_bg, inner_op, inner_stroke = "#0b2238", "0.82", "#1f4f6e"
         div_stroke = "#193e59"
-        en_fg, zh_fg = "#cbd5e1", "#94a3b8"
+        en_fg, zh_fg = "#cbd5e1", "#e2e8f0"
         st_bg, st_stroke, st_fg = "#0f2942", "#235272", "#e2e8f0"
-        wm_op, fg_op = "0.14", "0.94"
+        wm_op, fg_op = "0.13", "0.95"
 
-    # Capability pills (preserving original 4 pills with comfortable padding)
-    cap_pills = [
-        "梦华萤律 · 欧加系控充",
-        "Rust + 5-KMI 内核钩子",
-        "萤律 DTBO · ZRAM 侧载",
-        "TB710FU & PC 工具",
-    ]
-    cap_parts: list[str] = []
-    cx = 40.0
-    for txt in cap_pills:
-        pw = max(124.0, est_px(txt, 11.4) + 22.0)
-        esc = html.escape(txt)
-        cap_parts.append(
-            f'    <rect x="{cx:.1f}" y="114" width="{pw:.1f}" height="28" rx="14" '
-            f'fill="{cap_bg}" fill-opacity="0.86" stroke="{cap_stroke}" stroke-width="1.1"/>\n'
-            f'    <text x="{cx + pw / 2:.1f}" y="132" text-anchor="middle" fill="{cap_fg}">{esc}</text>'
-        )
-        cx += pw + 9.0
-    caps_xml = "\n".join(cap_parts)
+    title_txt = "梦华 · Menghua-ovo"
+    sub_txt = "Android Root 模块与 Windows 工具作者 · 梦华萤律"
+    en_txt = "OPLUS/OnePlus charging, Linux kernel modules, DTBO & Qualcomm graphics."
+    zh_txt = "专注欧加/一加恒压控充、Linux 内核模块、DTBO 硬件破限与高通画质增强。"
 
-    # Embedded sub-card tech stack pills (6 pills inside glass sub-card)
+    assert 28 + est_px(title_txt, 27.5) <= 536.0, "profile hero title too wide"
+    assert 28 + est_px(sub_txt, 15.0) <= 536.0, "profile hero subtitle too wide"
+    assert 40 + est_px(en_txt, 13.0) <= 640.0, "profile hero EN bio too wide"
+    assert 40 + est_px(zh_txt, 13.8) <= 640.0, "profile hero ZH bio too wide"
+
+    # 6 enlarged tech stack pills inside glass sub-card
     st_parts: list[str] = []
-    sx = 46.0
+    sx = 40.0
     for label, dot in HERO_STACKS:
-        pw = max(62.0, est_px(label, 11.2) + 32.0)
+        pw = max(62.0, est_px(label, 12.5) + 32.0)
         esc = html.escape(label)
         st_parts.append(
-            f'    <rect x="{sx:.1f}" y="251" width="{pw:.1f}" height="24" rx="12" '
+            f'    <rect x="{sx:.1f}" y="189" width="{pw:.1f}" height="27" rx="13.5" '
             f'fill="{st_bg}" fill-opacity="0.92" stroke="{st_stroke}" stroke-width="1"/>\n'
-            f'    <circle cx="{sx + 12:.1f}" cy="263" r="3.4" fill="{dot}"/>\n'
-            f'    <text x="{sx + 21:.1f}" y="267" fill="{st_fg}">{esc}</text>'
+            f'    <circle cx="{sx + 12.5:.1f}" cy="202.5" r="3.6" fill="{dot}"/>\n'
+            f'    <text x="{sx + 22.0:.1f}" y="207.0" fill="{st_fg}">{esc}</text>'
         )
         sx += pw + 8.0
+    assert sx - 8.0 <= 642.0, f"profile hero stack pills overflow: {sx - 8.0:.1f}"
     stacks_xml = "\n".join(st_parts)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" fill="none">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="248" viewBox="0 0 680 248" fill="none">
   <defs>
-    <linearGradient id="{pid}bg" x1="0" y1="0" x2="880" y2="310" gradientUnits="userSpaceOnUse">{bg_stops}</linearGradient>
-    <radialGradient id="{pid}g1" cx="720" cy="88" r="230" gradientUnits="userSpaceOnUse">
+    <linearGradient id="{pid}bg" x1="0" y1="0" x2="680" y2="248" gradientUnits="userSpaceOnUse">{bg_stops}</linearGradient>
+    <radialGradient id="{pid}g1" cx="560" cy="68" r="195" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="{g1[0]}" stop-opacity="{g1[1]}"/>
       <stop offset="1" stop-color="{g1[0]}" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="{pid}g2" cx="810" cy="36" r="170" gradientUnits="userSpaceOnUse">
+    <radialGradient id="{pid}g2" cx="630" cy="28" r="145" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="{g2[0]}" stop-opacity="{g2[1]}"/>
       <stop offset="1" stop-color="{g2[0]}" stop-opacity="0"/>
     </radialGradient>
@@ -294,41 +283,37 @@ def render_profile_hero(mode: str) -> str:
     </linearGradient>
   </defs>
 
-  <!-- Outer hero card -->
-  <rect x="1" y="1" width="878" height="308" rx="24" fill="url(#{pid}bg)" stroke="{stroke}" stroke-width="1.5"/>
-  <rect x="1" y="1" width="878" height="308" rx="24" fill="url(#{pid}g1)"/>
-  <rect x="1" y="1" width="878" height="308" rx="24" fill="url(#{pid}g2)"/>
+  <!-- Outer aurora card -->
+  <rect x="1" y="1" width="678" height="246" rx="22" fill="url(#{pid}bg)" stroke="{stroke}" stroke-width="1.5"/>
+  <rect x="1" y="1" width="678" height="246" rx="22" fill="url(#{pid}g1)"/>
+  <rect x="1" y="1" width="678" height="246" rx="22" fill="url(#{pid}g2)"/>
 
   <!-- Subtle aurora orbit arcs & watermark -->
-  <path d="M 560,180 C 615,82 720,34 868,42" stroke="{arc1}" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="5 5"/>
-  <path d="M 605,184 C 660,108 748,70 872,82" stroke="{arc2}" stroke-opacity="0.22" stroke-width="1.2"/>
-  <g transform="translate(650, -30) scale(0.62)" opacity="{wm_op}">
+  <path d="M 410,140 C 460,56 548,20 670,28" stroke="{arc1}" stroke-opacity="0.18" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <path d="M 450,144 C 500,76 575,48 672,58" stroke="{arc2}" stroke-opacity="0.22" stroke-width="1.1"/>
+  <g transform="translate(476, -34) scale(0.54)" opacity="{wm_op}">
     <path fill="url(#{pid}wg)" d="{WING_BODY}"/>
     <path fill="{core}" d="{WING_CORE}"/>
   </g>
 
   <!-- Crisp foreground Firefly emblem on top-right -->
-  <g transform="translate(718, 22) scale(0.30)" opacity="{fg_op}">
+  <g transform="translate(550, 9) scale(0.24)" opacity="{fg_op}">
     <path fill="url(#{pid}wg)" d="{WING_BODY}"/>
     <path fill="{core}" d="{WING_CORE}"/>
   </g>
-  <circle cx="702" cy="48" r="2.5" fill="{core}" fill-opacity="0.72"/>
-  <circle cx="846" cy="122" r="2.2" fill="{w1}" fill-opacity="0.72"/>
-  <circle cx="680" cy="126" r="1.8" fill="{w2}" fill-opacity="0.58"/>
+  <circle cx="542" cy="30" r="2.3" fill="{core}" fill-opacity="0.72"/>
+  <circle cx="654" cy="86" r="2.0" fill="{w1}" fill-opacity="0.72"/>
 
-  <!-- Preserved top banner typography & 4 capability pills -->
-  <text x="40" y="56" fill="{title_fg}" font-family="{FONT_STACK}" font-size="26" font-weight="700" letter-spacing="0.3">梦华 · Menghua-ovo</text>
-  <text x="40" y="88" fill="{sub_fg}" font-family="{FONT_STACK}" font-size="14" font-weight="400">Android Root 模块与 Windows 工具开发者 ｜ 代表作：梦华萤律（Menghua Tempo）</text>
-  <g font-family="{FONT_STACK}" font-size="11.4" font-weight="600">
-{caps_xml}
-  </g>
+  <!-- Top hero typography -->
+  <text x="28" y="49" fill="{title_fg}" font-family="{FONT_STACK}" font-size="27.5" font-weight="700" letter-spacing="0.2">{html.escape(title_txt)}</text>
+  <text x="28" y="79" fill="{sub_fg}" font-family="{FONT_STACK}" font-size="15" font-weight="400">{html.escape(sub_txt)}</text>
 
-  <!-- Embedded glass sub-card (大卡套小卡: bilingual bio + tech stack pills) -->
-  <rect x="26" y="162" width="828" height="128" rx="18" fill="{inner_bg}" fill-opacity="{inner_op}" stroke="{inner_stroke}" stroke-width="1.2"/>
-  <text x="46" y="191" fill="{en_fg}" font-family="{FONT_STACK}" font-size="11.8" font-weight="400">Independent Android low-level developer &amp; Windows utility maker — OPLUS/OnePlus charging, kernel modules, DTBO &amp; graphics.</text>
-  <text x="46" y="214" fill="{zh_fg}" font-family="{FONT_STACK}" font-size="12.2" font-weight="400">独立 Android 底层模块与 Windows 桌面小工具作者，专注欧加 / 一加恒压控充、Linux 内核模块、DTBO 硬件调校与高通图形管线增强。</text>
-  <line x1="46" y1="234" x2="834" y2="234" stroke="{div_stroke}" stroke-width="1.1"/>
-  <g font-family="{FONT_STACK}" font-size="11.2" font-weight="600">
+  <!-- Embedded glass sub-card (大卡套小卡: bilingual bio + enlarged stack pills) -->
+  <rect x="22" y="102" width="636" height="128" rx="16" fill="{inner_bg}" fill-opacity="{inner_op}" stroke="{inner_stroke}" stroke-width="1.2"/>
+  <text x="40" y="132" fill="{en_fg}" font-family="{FONT_STACK}" font-size="13" font-weight="400">{html.escape(en_txt)}</text>
+  <text x="40" y="158" fill="{zh_fg}" font-family="{FONT_STACK}" font-size="13.8" font-weight="500">{html.escape(zh_txt)}</text>
+  <line x1="40" y1="174" x2="640" y2="174" stroke="{div_stroke}" stroke-width="1.1"/>
+  <g font-family="{FONT_STACK}" font-size="12.5" font-weight="600">
 {stacks_xml}
   </g>
 </svg>
@@ -336,7 +321,7 @@ def render_profile_hero(mode: str) -> str:
 
 
 def render_section_pill(sec: dict[str, Any], mode: str) -> str:
-    """Section heading pill matching tempo-eco-badge aesthetic (rounded gradient capsule + icon + dot)."""
+    """Compact section heading pill (height=28, rendered at height=24) matching tempo-eco-badge aesthetic."""
     dark = mode == "dark"
     pid = f"sec_{sec['slug']}_{mode[0]}_"
     is_cool = sec["style"] == "cool"
@@ -361,18 +346,19 @@ def render_section_pill(sec: dict[str, Any], mode: str) -> str:
 
     text = sec["text"]
     esc = html.escape(text)
-    width = int(round(max(240.0, est_px(text, 12.2) + 76.0)))
-    height = 32
+    width = int(round(max(210.0, est_px(text, 11.8) + 64.0)))
+    assert width <= 295, f"section pill '{sec['slug']}' too wide: {width}"
+    height = 28
     rx = height / 2.0
 
     if sec["icon"] == "wing":
-        icon_xml = f"""  <g transform="translate(13, 5.2) scale(0.053)">
+        icon_xml = f"""  <g transform="translate(11, 4.0) scale(0.048)">
     <path fill="url(#{pid}wg)" d="{WING_BODY}"/>
     <path fill="{core}" d="{WING_CORE}"/>
   </g>"""
     else:
-        icon_xml = f"""  <polygon points="22,8.5 29.5,16 22,23.5 14.5,16" fill="url(#{pid}wg)" stroke="{core}" stroke-width="1.2" stroke-linejoin="round"/>
-  <polygon points="22,12 25.5,16 22,20 18.5,16" fill="#ffffff" fill-opacity="0.4"/>"""
+        icon_xml = f"""  <polygon points="19.5,7.2 26.2,14 19.5,20.8 12.8,14" fill="url(#{pid}wg)" stroke="{core}" stroke-width="1.15" stroke-linejoin="round"/>
+  <polygon points="19.5,10.5 22.6,14 19.5,17.5 16.4,14" fill="#ffffff" fill-opacity="0.4"/>"""
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none">
   <defs>
@@ -383,10 +369,10 @@ def render_section_pill(sec: dict[str, Any], mode: str) -> str:
       <stop offset="0" stop-color="{w1}"/><stop offset="1" stop-color="{w2}"/>
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="{width - 1.5:.2f}" height="{height - 1.5:.2f}" rx="{rx - 0.75:.2f}" fill="url(#{pid}bg)" stroke="{stroke}" stroke-width="1.25"/>
+  <rect x="0.75" y="0.75" width="{width - 1.5:.2f}" height="{height - 1.5:.2f}" rx="{rx - 0.75:.2f}" fill="url(#{pid}bg)" stroke="{stroke}" stroke-width="1.2"/>
 {icon_xml}
-  <text x="41" y="20.4" fill="{fg}" font-family="{FONT_STACK}" font-size="12.2" font-weight="600" letter-spacing="0.2">{esc}</text>
-  <circle cx="{width - 15}" cy="{height / 2:.1f}" r="2.7" fill="{dot}"/>
+  <text x="36" y="18.2" fill="{fg}" font-family="{FONT_STACK}" font-size="11.8" font-weight="600" letter-spacing="0.2">{esc}</text>
+  <circle cx="{width - 13}" cy="{height / 2:.1f}" r="2.5" fill="{dot}"/>
 </svg>
 """
 
@@ -404,7 +390,7 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
                 "shadow": None,
                 "title": "#0f172a",
                 "desc_en": "#334155",
-                "desc_zh": "#475569",
+                "desc_zh": "#1e293b",
                 "tag_bg": "#ffffff",
                 "tag_op": "0.88",
                 "tag_stroke": "#99f6e4",
@@ -417,10 +403,9 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
                 "dl_stroke": "#a7f3d0",
                 "dl_fg": "#047857",
                 "stack_bg": "#ffffff",
-                "stack_op": "0.86",
+                "stack_op": "0.88",
                 "stack_stroke": "#cbd5e1",
                 "stack_fg": "#334155",
-                "hint_fg": "#0f766e",
                 "icon_bg": "#ffffff",
                 "icon_stroke": "#99f6e4",
             }
@@ -433,7 +418,7 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
             "shadow": None,
             "title": "#f8fafc",
             "desc_en": "#cbd5e1",
-            "desc_zh": "#94a3b8",
+            "desc_zh": "#e2e8f0",
             "tag_bg": "#0f2942",
             "tag_op": "0.90",
             "tag_stroke": "#235a78",
@@ -449,7 +434,6 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
             "stack_op": "0.90",
             "stack_stroke": "#1e3a5f",
             "stack_fg": "#cbd5e1",
-            "hint_fg": "#5eead4",
             "icon_bg": "#0c2238",
             "icon_stroke": "#235a78",
         }
@@ -464,8 +448,8 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
                 "stroke_w": "1.8",
                 "shadow": "#18191e",
                 "title": "#141519",
-                "desc_en": "#2c2f38",
-                "desc_zh": "#4b4f5c",
+                "desc_en": "#3c404b",
+                "desc_zh": "#1f222a",
                 "tag_bg": "#ffffff",
                 "tag_op": "1",
                 "tag_stroke": "#18191e",
@@ -481,7 +465,6 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
                 "stack_op": "1",
                 "stack_stroke": "#18191e",
                 "stack_fg": "#141519",
-                "hint_fg": "#e11d48",
                 "icon_bg": "#faf8f2",
                 "icon_stroke": "#18191e",
             }
@@ -493,8 +476,8 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
             "stroke_w": "1.6",
             "shadow": "#050608",
             "title": "#f4f5f9",
-            "desc_en": "#cbd0dc",
-            "desc_zh": "#9399aa",
+            "desc_en": "#bcc2d0",
+            "desc_zh": "#e5e7ef",
             "tag_bg": "#1e2028",
             "tag_op": "1",
             "tag_stroke": "#fb4b6b",
@@ -510,7 +493,6 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
             "stack_op": "1",
             "stack_stroke": "#393d4c",
             "stack_fg": "#e2e5ee",
-            "hint_fg": "#fb4b6b",
             "icon_bg": "#181a20",
             "icon_stroke": "#52576b",
         }
@@ -525,8 +507,8 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
                 "stroke_w": "1.35",
                 "shadow": None,
                 "title": "#0c2238",
-                "desc_en": "#1e3a5f",
-                "desc_zh": "#3b5b7a",
+                "desc_en": "#2d4c6b",
+                "desc_zh": "#153250",
                 "tag_bg": "#ffffff",
                 "tag_op": "0.88",
                 "tag_stroke": "#7dd3fc",
@@ -542,7 +524,6 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
                 "stack_op": "0.88",
                 "stack_stroke": "#bae6fd",
                 "stack_fg": "#0f2942",
-                "hint_fg": "#0284c7",
                 "icon_bg": "#0b2238",
                 "icon_stroke": "#38bdf8",
             }
@@ -555,7 +536,7 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
             "shadow": None,
             "title": "#f0f9ff",
             "desc_en": "#bae6fd",
-            "desc_zh": "#8ec5e0",
+            "desc_zh": "#e0f2fe",
             "tag_bg": "#0a253d",
             "tag_op": "0.92",
             "tag_stroke": "#29698f",
@@ -571,7 +552,6 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
             "stack_op": "0.92",
             "stack_stroke": "#1d4a68",
             "stack_fg": "#e0f2fe",
-            "hint_fg": "#38bdf8",
             "icon_bg": "#081c2f",
             "icon_stroke": "#38bdf8",
         }
@@ -586,8 +566,8 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
                 "stroke_w": "1.3",
                 "shadow": None,
                 "title": "#1d1d1f",
-                "desc_en": "#424245",
-                "desc_zh": "#6e6e73",
+                "desc_en": "#515154",
+                "desc_zh": "#2c2c2e",
                 "tag_bg": "#ffffff",
                 "tag_op": "0.92",
                 "tag_stroke": "#bfdbfe",
@@ -603,7 +583,6 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
                 "stack_op": "0.92",
                 "stack_stroke": "#d2d2d7",
                 "stack_fg": "#1d1d1f",
-                "hint_fg": "#0071e3",
                 "icon_bg": "#ffffff",
                 "icon_stroke": "#d2d2d7",
             }
@@ -615,8 +594,8 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
             "stroke_w": "1.3",
             "shadow": None,
             "title": "#f5f5f7",
-            "desc_en": "#c7c7cc",
-            "desc_zh": "#8e8e93",
+            "desc_en": "#aeaeb2",
+            "desc_zh": "#e5e5ea",
             "tag_bg": "#1a1f2e",
             "tag_op": "0.92",
             "tag_stroke": "#1e40af",
@@ -632,7 +611,6 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
             "stack_op": "0.95",
             "stack_stroke": "#2c2c34",
             "stack_fg": "#e5e5ea",
-            "hint_fg": "#0a84ff",
             "icon_bg": "#18181f",
             "icon_stroke": "#2c2c36",
         }
@@ -647,8 +625,8 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
             "stroke_w": "1.35",
             "shadow": None,
             "title": "#0c2340",
-            "desc_en": "#1e3a5f",
-            "desc_zh": "#475569",
+            "desc_en": "#2a4768",
+            "desc_zh": "#152c48",
             "tag_bg": "#ffffff",
             "tag_op": "0.88",
             "tag_stroke": "#fcd34d",
@@ -664,7 +642,6 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
             "stack_op": "0.88",
             "stack_stroke": "#bfdbfe",
             "stack_fg": "#1e3a5f",
-            "hint_fg": "#0369a1",
             "icon_bg": "#ffffff",
             "icon_stroke": "#93c5fd",
         }
@@ -677,7 +654,7 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
         "shadow": None,
         "title": "#f8fafc",
         "desc_en": "#cbd5e1",
-        "desc_zh": "#94a3b8",
+        "desc_zh": "#e2e8f0",
         "tag_bg": "#1a2538",
         "tag_op": "0.92",
         "tag_stroke": "#b45309",
@@ -693,7 +670,6 @@ def theme_palette(theme: str, mode: str) -> dict[str, Any]:
         "stack_op": "0.92",
         "stack_stroke": "#1e3a5f",
         "stack_fg": "#e2e8f0",
-        "hint_fg": "#fbbf24",
         "icon_bg": "#0a1e34",
         "icon_stroke": "#295e8a",
     }
@@ -714,15 +690,15 @@ def render_theme_decor_and_icon(
       <stop offset="0" stop-color="{w1}"/><stop offset="1" stop-color="{w2}"/>
     </linearGradient>"""
         decor = f"""
-  <path d="M 620,130 C 675,64 755,30 868,38" stroke="{arc1}" stroke-opacity="0.18" stroke-width="1.4" stroke-dasharray="5 5"/>
-  <path d="M 660,130 C 712,82 778,56 870,66" stroke="{arc2}" stroke-opacity="0.20" stroke-width="1.1"/>
-  <g transform="translate(722, -6) scale(0.36)" opacity="{0.14 if dark else 0.12}">
+  <path d="M 465,152 C 512,86 582,52 670,60" stroke="{arc1}" stroke-opacity="0.17" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <path d="M 500,154 C 544,104 600,76 672,86" stroke="{arc2}" stroke-opacity="0.20" stroke-width="1.1"/>
+  <g transform="translate(534, 10) scale(0.35)" opacity="{0.14 if dark else 0.12}">
     <path fill="url(#{pid}wg)" d="{WING_BODY}"/>
     <path fill="{core}" d="{WING_CORE}"/>
   </g>"""
         icon = f"""
-  <rect x="22" y="24" width="52" height="52" rx="15" fill="{pal['icon_bg']}" stroke="{pal['icon_stroke']}" stroke-width="1.3"/>
-  <g transform="translate(26.5, 29) scale(0.103)">
+  <rect x="20" y="22" width="54" height="54" rx="15" fill="{pal['icon_bg']}" stroke="{pal['icon_stroke']}" stroke-width="1.3"/>
+  <g transform="translate(24.7, 27.2) scale(0.107)">
     <path fill="url(#{pid}wg)" d="{WING_BODY}"/>
     <path fill="{core}" d="{WING_CORE}"/>
   </g>"""
@@ -739,20 +715,20 @@ def render_theme_decor_and_icon(
       <circle cx="9" cy="9" r="1.15" fill="{dot_color}" fill-opacity="{dot_op}"/>
     </pattern>"""
         decor = f"""
-  <rect x="1.5" y="1.5" width="873" height="125" rx="18" fill="url(#{pid}dots)"/>
+  <rect x="1.5" y="1.5" width="673" height="149" rx="18" fill="url(#{pid}dots)"/>
   <g stroke="{wing_fill}" stroke-opacity="{0.11 if dark else 0.08}" stroke-width="1.2">
-    <line x1="780" y1="64" x2="868" y2="12"/><line x1="786" y1="68" x2="870" y2="44"/>
-    <line x1="786" y1="74" x2="870" y2="96"/><line x1="774" y1="80" x2="854" y2="124"/>
+    <line x1="590" y1="80" x2="668" y2="20"/><line x1="596" y1="84" x2="670" y2="56"/>
+    <line x1="596" y1="90" x2="670" y2="114"/><line x1="584" y1="96" x2="654" y2="146"/>
   </g>
-  <g transform="translate(722, -4) scale(0.35)" opacity="{0.14 if dark else 0.10}">
+  <g transform="translate(534, 12) scale(0.34)" opacity="{0.14 if dark else 0.10}">
     <path fill="{wing_fill}" d="{WING_BODY}"/>
     <path fill="{core}" d="{WING_CORE}"/>
   </g>"""
         icon = f"""
-  <rect x="24" y="26" width="52" height="52" rx="14" fill="{'#060709' if dark else '#18191e'}"/>
-  <rect x="22" y="24" width="52" height="52" rx="14" fill="{pal['icon_bg']}" stroke="{pal['icon_stroke']}" stroke-width="1.8"/>
-  <rect x="23" y="25" width="50" height="50" rx="13" fill="url(#{pid}dots)"/>
-  <g transform="translate(26.5, 29) scale(0.103)">
+  <rect x="22" y="24" width="54" height="54" rx="14" fill="{'#060709' if dark else '#18191e'}"/>
+  <rect x="20" y="22" width="54" height="54" rx="14" fill="{pal['icon_bg']}" stroke="{pal['icon_stroke']}" stroke-width="1.8"/>
+  <rect x="21" y="23" width="52" height="52" rx="13" fill="url(#{pid}dots)"/>
+  <g transform="translate(24.7, 27.2) scale(0.107)">
     <path fill="{wing_fill}" d="{WING_BODY}"/>
     <path fill="{core}" d="{WING_CORE}"/>
   </g>"""
@@ -767,21 +743,21 @@ def render_theme_decor_and_icon(
       <stop offset="0" stop-color="#ecfeff"/><stop offset="0.5" stop-color="#5eead4"/><stop offset="1" stop-color="#0ea5e9"/>
     </linearGradient>"""
         decor = f"""
-  <rect x="726" y="18" width="124" height="96" rx="18" stroke="{line}" stroke-opacity="{0.22 if dark else 0.20}" stroke-width="1.3" stroke-dasharray="6 4"/>
-  <g stroke="{pin}" stroke-opacity="{0.28 if dark else 0.24}" stroke-width="2" stroke-linecap="round">
-    <line x1="758" y1="8" x2="758" y2="16"/><line x1="788" y1="8" x2="788" y2="16"/><line x1="818" y1="8" x2="818" y2="16"/>
-    <line x1="758" y1="116" x2="758" y2="124"/><line x1="788" y1="116" x2="788" y2="124"/><line x1="818" y1="116" x2="818" y2="124"/>
-    <line x1="714" y1="44" x2="724" y2="44"/><line x1="714" y1="66" x2="724" y2="66"/><line x1="714" y1="88" x2="724" y2="88"/>
-    <line x1="852" y1="44" x2="862" y2="44"/><line x1="852" y1="66" x2="862" y2="66"/><line x1="852" y1="88" x2="862" y2="88"/>
+  <rect x="546" y="42" width="104" height="92" rx="16" stroke="{line}" stroke-opacity="{0.22 if dark else 0.20}" stroke-width="1.3" stroke-dasharray="6 4"/>
+  <g stroke="{pin}" stroke-opacity="{0.26 if dark else 0.22}" stroke-width="2" stroke-linecap="round">
+    <line x1="574" y1="33" x2="574" y2="40"/><line x1="598" y1="33" x2="598" y2="40"/><line x1="622" y1="33" x2="622" y2="40"/>
+    <line x1="574" y1="136" x2="574" y2="143"/><line x1="598" y1="136" x2="598" y2="143"/><line x1="622" y1="136" x2="622" y2="143"/>
+    <line x1="536" y1="68" x2="544" y2="68"/><line x1="536" y1="88" x2="544" y2="88"/><line x1="536" y1="108" x2="544" y2="108"/>
+    <line x1="652" y1="68" x2="660" y2="68"/><line x1="652" y1="88" x2="660" y2="88"/><line x1="652" y1="108" x2="660" y2="108"/>
   </g>
-  <g transform="translate(724, 2) scale(0.31)" opacity="{0.14 if dark else 0.13}">
+  <g transform="translate(538, 28) scale(0.29)" opacity="{0.14 if dark else 0.13}">
     <path fill="url(#{pid}wg)" d="{WING_BODY}"/>
     <path fill="{core}" d="{WING_CORE}"/>
   </g>"""
         icon = f"""
-  <rect x="22" y="24" width="52" height="52" rx="14" fill="{pal['icon_bg']}" stroke="{pal['icon_stroke']}" stroke-width="1.4"/>
-  <rect x="29" y="31" width="38" height="38" rx="8" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 2.5"/>
-  <g transform="translate(28, 30.5) scale(0.095)">
+  <rect x="20" y="22" width="54" height="54" rx="14" fill="{pal['icon_bg']}" stroke="{pal['icon_stroke']}" stroke-width="1.4"/>
+  <rect x="27" y="29" width="40" height="40" rx="8" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 2.5"/>
+  <g transform="translate(26.5, 29) scale(0.098)">
     <path fill="url(#{pid}wg)" d="{WING_BODY}"/>
     <path fill="{core}" d="{WING_CORE}"/>
   </g>"""
@@ -790,41 +766,41 @@ def render_theme_decor_and_icon(
     if theme == "tb710_apple":
         acc = "#0a84ff" if dark else "#0071e3"
         extra_defs = f"""
-    <linearGradient id="{pid}hdr" x1="22" y1="24" x2="74" y2="76" gradientUnits="userSpaceOnUse">
+    <linearGradient id="{pid}hdr" x1="20" y1="22" x2="74" y2="76" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="{acc}"/><stop offset="0.55" stop-color="#30d158"/><stop offset="1" stop-color="#ff9f0a"/>
     </linearGradient>"""
         decor = f"""
   <g stroke="{acc}" stroke-opacity="{0.15 if dark else 0.10}" stroke-width="1.1">
-    <rect x="742" y="24" width="104" height="72" rx="12"/>
-    <rect x="752" y="34" width="84" height="52" rx="8" stroke-dasharray="4 4"/>
-    <line x1="742" y1="60" x2="846" y2="60" stroke-opacity="{0.10 if dark else 0.08}"/>
-    <line x1="794" y1="24" x2="794" y2="96" stroke-opacity="{0.10 if dark else 0.08}"/>
+    <rect x="556" y="54" width="96" height="68" rx="12"/>
+    <rect x="566" y="64" width="76" height="48" rx="8" stroke-dasharray="4 4"/>
+    <line x1="556" y1="88" x2="652" y2="88" stroke-opacity="{0.10 if dark else 0.08}"/>
+    <line x1="604" y1="54" x2="604" y2="122" stroke-opacity="{0.10 if dark else 0.08}"/>
   </g>
-  <circle cx="830" cy="36" r="24" fill="#ff9f0a" fill-opacity="{0.08 if dark else 0.07}"/>"""
+  <circle cx="634" cy="64" r="22" fill="#ff9f0a" fill-opacity="{0.08 if dark else 0.07}"/>"""
         icon = f"""
-  <rect x="22" y="24" width="52" height="52" rx="14" fill="{pal['icon_bg']}" stroke="{pal['icon_stroke']}" stroke-width="1.3"/>
-  <rect x="31" y="35" width="34" height="24" rx="5" stroke="url(#{pid}hdr)" stroke-width="2.2"/>
-  <path d="M 38 64 H 58" stroke="{acc}" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M 41 47 L 46 42 L 51 47 L 56 41" stroke="url(#{pid}hdr)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>"""
+  <rect x="20" y="22" width="54" height="54" rx="14" fill="{pal['icon_bg']}" stroke="{pal['icon_stroke']}" stroke-width="1.3"/>
+  <rect x="29" y="33" width="36" height="25" rx="5" stroke="url(#{pid}hdr)" stroke-width="2.2"/>
+  <path d="M 37 64 H 57" stroke="{acc}" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 40 46 L 45 41 L 50 46 L 56 40" stroke="url(#{pid}hdr)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>"""
         return extra_defs, decor, icon
 
     # lol_hextech
     blue = "#38bdf8" if dark else "#0284c7"
     gold = "#fbbf24" if dark else "#d97706"
     extra_defs = f"""
-    <linearGradient id="{pid}gem" x1="34" y1="30" x2="62" y2="70" gradientUnits="userSpaceOnUse">
+    <linearGradient id="{pid}gem" x1="33" y1="28" x2="61" y2="70" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#e0f2fe"/><stop offset="0.45" stop-color="#38bdf8"/><stop offset="1" stop-color="#0284c7"/>
     </linearGradient>"""
     decor = f"""
   <g stroke="{gold}" stroke-opacity="{0.22 if dark else 0.20}" stroke-width="1.2">
-    <polygon points="802,16 846,66 802,116 758,66"/>
-    <polygon points="802,28 834,66 802,104 770,66" stroke="{blue}" stroke-opacity="{0.26 if dark else 0.22}"/>
+    <polygon points="604,40 644,88 604,136 564,88"/>
+    <polygon points="604,52 633,88 604,124 575,88" stroke="{blue}" stroke-opacity="{0.26 if dark else 0.22}"/>
   </g>
-  <polygon points="802,42 820,66 802,90 784,66" fill="url(#{pid}gem)" fill-opacity="{0.18 if dark else 0.16}"/>"""
+  <polygon points="604,64 621,88 604,112 587,88" fill="url(#{pid}gem)" fill-opacity="{0.18 if dark else 0.16}"/>"""
     icon = f"""
-  <rect x="22" y="24" width="52" height="52" rx="14" fill="{pal['icon_bg']}" stroke="{pal['icon_stroke']}" stroke-width="1.4"/>
-  <polygon points="48,31 61,50 48,69 35,50" fill="url(#{pid}gem)" stroke="{gold}" stroke-width="1.5" stroke-linejoin="round"/>
-  <polygon points="48,37 54,50 48,63 42,50" fill="#ffffff" fill-opacity="0.35"/>"""
+  <rect x="20" y="22" width="54" height="54" rx="14" fill="{pal['icon_bg']}" stroke="{pal['icon_stroke']}" stroke-width="1.4"/>
+  <polygon points="47,29 61,49 47,69 33,49" fill="url(#{pid}gem)" stroke="{gold}" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="47,36 54,49 47,62 40,49" fill="#ffffff" fill-opacity="0.35"/>"""
     return extra_defs, decor, icon
 
 
@@ -835,9 +811,9 @@ def render_project_card(proj: dict[str, Any], ver: str, downloads: int, mode: st
     extra_defs, decor, icon = render_theme_decor_and_icon(theme, mode, pid, pal)
 
     is_manga = pal["shadow"] is not None
-    w, h = 880, 132
+    w, h = 680, 156
     rx, ry = (1, 1)
-    rw, rh = (874, 126) if is_manga else (878, 130)
+    rw, rh = (674, 150) if is_manga else (678, 154)
     corner = 18 if is_manga else 20
 
     shadow_rect = (
@@ -850,51 +826,74 @@ def render_project_card(proj: dict[str, Any], ver: str, downloads: int, mode: st
         f'<stop offset="{off}" stop-color="{col}"/>' for col, off in pal["bg_stops"]
     )
 
-    title_text = html.escape(proj["title"])
-    tag_text = html.escape(proj["tag_pill"])
-    desc_en = html.escape(proj["desc_en"])
-    desc_zh = html.escape(proj["desc_zh"])
+    title_raw = proj["title"]
+    tag_raw = proj["tag_pill"]
+    desc_en_raw = proj["desc_en"]
+    desc_zh_raw = proj["desc_zh"]
+    dl_raw = fmt_downloads(downloads)
+
+    title_text = html.escape(title_raw)
+    tag_text = html.escape(tag_raw)
+    desc_en = html.escape(desc_en_raw)
+    desc_zh = html.escape(desc_zh_raw)
     ver_text = html.escape(ver)
-    dl_text = html.escape(fmt_downloads(downloads))
+    dl_text = html.escape(dl_raw)
 
-    # Right-aligned version & downloads pills (generous width for wide fonts)
-    right_edge = 854.0 if is_manga else 858.0
-    dl_w = max(66.0, est_px(fmt_downloads(downloads), 11.0) + 22.0)
-    ver_w = max(62.0, est_px(ver, 11.0) + 22.0)
+    # Right-aligned dynamic version & download pills (enlarged 12px)
+    right_edge = 654.0 if is_manga else 658.0
+    dl_w = max(68.0, est_px(dl_raw, 12.0) + 22.0)
+    ver_w = max(66.0, est_px(ver, 12.0) + 22.0)
     dl_x = right_edge - dl_w
-    ver_x = dl_x - 8.0 - ver_w
+    ver_x = dl_x - 7.0 - ver_w
 
-    # Left title + balanced 14px breathing gap to tag pill
-    title_x = 90.0
-    title_size = 17.5 if len(proj["title"]) > 24 else 18.0
-    title_w = est_px(proj["title"], title_size)
-    tag_w = max(96.0, est_px(proj["tag_pill"], 11.0) + 22.0)
-    tag_x = min(title_x + title_w + 14.0, ver_x - 14.0 - tag_w)
+    # Left title + category tag pill with hard anti-collision check
+    title_x = 88.0
+    if len(title_raw) > 24:
+        title_size = 18.5
+    elif len(title_raw) > 16:
+        title_size = 20.5
+    else:
+        title_size = 21.0
+    title_w = est_px(title_raw, title_size)
+    tag_w = max(70.0, est_px(tag_raw, 11.8) + 20.0)
+    tag_x = title_x + title_w + 11.0
+    assert (
+        tag_x + tag_w <= ver_x - 12.0
+    ), f"card '{proj['slug']}' tag overlaps version pill: {tag_x + tag_w:.1f} vs {ver_x - 12.0:.1f}"
 
-    # Bottom stack pills with symmetric padding
+    # Descriptions hard width check
+    assert (
+        title_x + est_px(desc_en_raw, 12.6) <= right_edge - 4.0
+    ), f"card '{proj['slug']}' EN desc too wide: {title_x + est_px(desc_en_raw, 12.6):.1f}"
+    assert (
+        title_x + est_px(desc_zh_raw, 14.4) <= right_edge - 4.0
+    ), f"card '{proj['slug']}' ZH desc too wide: {title_x + est_px(desc_zh_raw, 14.4):.1f}"
+
+    # Bottom 4 stack pills (enlarged 12px Bold, height 25px, no redundant View Repo)
     stack_parts: list[str] = []
-    sx = 90.0
+    sx = 88.0
     for label, dot_color in proj["stacks"]:
-        pw = max(54.0, est_px(label, 11.0) + 28.0)
+        pw = max(60.0, est_px(label, 12.0) + 32.0)
         esc_label = html.escape(label)
         stack_parts.append(
-            f'    <rect x="{sx:.1f}" y="99" width="{pw:.1f}" height="22" rx="11" '
+            f'    <rect x="{sx:.1f}" y="116" width="{pw:.1f}" height="25" rx="12.5" '
             f'fill="{pal["stack_bg"]}" fill-opacity="{pal["stack_op"]}" '
             f'stroke="{pal["stack_stroke"]}" stroke-width="1"/>\n'
-            f'    <circle cx="{sx + 11.5:.1f}" cy="110" r="3.2" fill="{dot_color}"/>\n'
-            f'    <text x="{sx + 20.5:.1f}" y="113.8" fill="{pal["stack_fg"]}">{esc_label}</text>'
+            f'    <circle cx="{sx + 12.0:.1f}" cy="128.5" r="3.4" fill="{dot_color}"/>\n'
+            f'    <text x="{sx + 21.5:.1f}" y="132.8" fill="{pal["stack_fg"]}">{esc_label}</text>'
         )
         sx += pw + 8.0
+    assert sx - 8.0 <= right_edge, f"card '{proj['slug']}' stacks overflow: {sx - 8.0:.1f}"
     stacks_xml = "\n".join(stack_parts)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
   <defs>
     <linearGradient id="{pid}bg" x1="0" y1="0" x2="{w}" y2="{h}" gradientUnits="userSpaceOnUse">{stops_xml}</linearGradient>
-    <radialGradient id="{pid}g1" cx="760" cy="40" r="220" gradientUnits="userSpaceOnUse">
+    <radialGradient id="{pid}g1" cx="585" cy="42" r="200" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="{pal['glow1'][0]}" stop-opacity="{pal['glow1'][1]}"/>
       <stop offset="1" stop-color="{pal['glow1'][0]}" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="{pid}g2" cx="120" cy="120" r="180" gradientUnits="userSpaceOnUse">
+    <radialGradient id="{pid}g2" cx="100" cy="140" r="160" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="{pal['glow2'][0]}" stop-opacity="{pal['glow2'][1]}"/>
       <stop offset="1" stop-color="{pal['glow2'][0]}" stop-opacity="0"/>
     </radialGradient>{extra_defs}
@@ -906,26 +905,24 @@ def render_project_card(proj: dict[str, Any], ver: str, downloads: int, mode: st
 {icon}
 
   <!-- Title & category pill -->
-  <text x="{title_x:.0f}" y="42" fill="{pal['title']}" font-family="{FONT_STACK}" font-size="{title_size}" font-weight="700" letter-spacing="0.15">{title_text}</text>
-  <rect x="{tag_x:.1f}" y="24.5" width="{tag_w:.1f}" height="22" rx="11" fill="{pal['tag_bg']}" fill-opacity="{pal['tag_op']}" stroke="{pal['tag_stroke']}" stroke-width="1.1"/>
-  <text x="{tag_x + tag_w / 2:.1f}" y="39.3" text-anchor="middle" fill="{pal['tag_fg']}" font-family="{FONT_STACK}" font-size="11" font-weight="600">{tag_text}</text>
+  <text x="{title_x:.0f}" y="43" fill="{pal['title']}" font-family="{FONT_STACK}" font-size="{title_size}" font-weight="700" letter-spacing="0.1">{title_text}</text>
+  <rect x="{tag_x:.1f}" y="24.5" width="{tag_w:.1f}" height="24" rx="12" fill="{pal['tag_bg']}" fill-opacity="{pal['tag_op']}" stroke="{pal['tag_stroke']}" stroke-width="1.1"/>
+  <text x="{tag_x + tag_w / 2:.1f}" y="40.5" text-anchor="middle" fill="{pal['tag_fg']}" font-family="{FONT_STACK}" font-size="11.8" font-weight="600">{tag_text}</text>
 
   <!-- Right-top release & download pills -->
-  <rect x="{ver_x:.1f}" y="24" width="{ver_w:.1f}" height="22" rx="11" fill="{pal['ver_bg']}" stroke="{pal['ver_stroke']}" stroke-width="1"/>
-  <text x="{ver_x + ver_w / 2:.1f}" y="38.8" text-anchor="middle" fill="{pal['ver_fg']}" font-family="{MONO_STACK}" font-size="11" font-weight="700">{ver_text}</text>
-  <rect x="{dl_x:.1f}" y="24" width="{dl_w:.1f}" height="22" rx="11" fill="{pal['dl_bg']}" fill-opacity="{pal['dl_op']}" stroke="{pal['dl_stroke']}" stroke-width="1"/>
-  <text x="{dl_x + dl_w / 2:.1f}" y="38.8" text-anchor="middle" fill="{pal['dl_fg']}" font-family="{MONO_STACK}" font-size="11" font-weight="600">{dl_text}</text>
+  <rect x="{ver_x:.1f}" y="24" width="{ver_w:.1f}" height="25" rx="12.5" fill="{pal['ver_bg']}" stroke="{pal['ver_stroke']}" stroke-width="1"/>
+  <text x="{ver_x + ver_w / 2:.1f}" y="40.6" text-anchor="middle" fill="{pal['ver_fg']}" font-family="{MONO_STACK}" font-size="12" font-weight="700">{ver_text}</text>
+  <rect x="{dl_x:.1f}" y="24" width="{dl_w:.1f}" height="25" rx="12.5" fill="{pal['dl_bg']}" fill-opacity="{pal['dl_op']}" stroke="{pal['dl_stroke']}" stroke-width="1"/>
+  <text x="{dl_x + dl_w / 2:.1f}" y="40.6" text-anchor="middle" fill="{pal['dl_fg']}" font-family="{MONO_STACK}" font-size="12" font-weight="600">{dl_text}</text>
 
-  <!-- Bilingual description -->
-  <text x="{title_x:.0f}" y="66.5" fill="{pal['desc_en']}" font-family="{FONT_STACK}" font-size="11.8" font-weight="400">{desc_en}</text>
-  <text x="{title_x:.0f}" y="86.5" fill="{pal['desc_zh']}" font-family="{FONT_STACK}" font-size="12.2" font-weight="400">{desc_zh}</text>
+  <!-- Bilingual description (enlarged for mobile readability) -->
+  <text x="{title_x:.0f}" y="73" fill="{pal['desc_en']}" font-family="{FONT_STACK}" font-size="12.6" font-weight="400">{desc_en}</text>
+  <text x="{title_x:.0f}" y="98" fill="{pal['desc_zh']}" font-family="{FONT_STACK}" font-size="14.4" font-weight="500">{desc_zh}</text>
 
   <!-- Tech stack pills -->
-  <g font-family="{FONT_STACK}" font-size="11" font-weight="600">
+  <g font-family="{FONT_STACK}" font-size="12" font-weight="600">
 {stacks_xml}
   </g>
-
-  <text x="{right_edge:.1f}" y="114" text-anchor="end" fill="{pal['hint_fg']}" fill-opacity="0.82" font-family="{FONT_STACK}" font-size="11.2" font-weight="600">View Repo →</text>
 </svg>
 """
 
@@ -937,25 +934,36 @@ def render_footer_card(mode: str) -> str:
         stops = '<stop offset="0" stop-color="#ecfdf5"/><stop offset="0.52" stop-color="#f0f9ff"/><stop offset="1" stop-color="#fefce8"/>'
         stroke = "#99f6e4"
         g1, g2 = ("#2dd4bf", "0.20"), ("#fde68a", "0.22")
-        title, en_fg, zh_fg = "#0f172a", "#334155", "#475569"
+        title_fg, en_fg, zh_fg = "#0f172a", "#334155", "#1e293b"
         w1, w2, core = "#14b8a6", "#0284c7", "#f59e0b"
         pill_bg, pill_stroke, pill_fg = "#ffffff", "#99f6e4", "#0f766e"
     else:
         stops = '<stop offset="0" stop-color="#081226"/><stop offset="0.55" stop-color="#0d213a"/><stop offset="1" stop-color="#0b2a34"/>'
         stroke = "#1e4e68"
         g1, g2 = ("#14b8a6", "0.22"), ("#f59e0b", "0.18")
-        title, en_fg, zh_fg = "#f8fafc", "#cbd5e1", "#94a3b8"
+        title_fg, en_fg, zh_fg = "#f8fafc", "#cbd5e1", "#e2e8f0"
         w1, w2, core = "#5eead4", "#38bdf8", "#fbbf24"
         pill_bg, pill_stroke, pill_fg = "#0f2942", "#235a78", "#99f6e4"
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="880" height="106" viewBox="0 0 880 106" fill="none">
+    title_txt = "Contact & Feedback · 交流与反馈"
+    pill_txt = "一键导出脱敏诊断包优先"
+    en_txt = "Include device, OS, version & repro steps (attach diagnostic bundle for Tempo)."
+    zh_txt = "反馈请附机型、系统与版本号及复现步骤（梦华萤律可在诊断页导出脱敏诊断包）。"
+
+    pill_x = 26.0 + est_px(title_txt, 18.0) + 14.0
+    pill_w = max(156.0, est_px(pill_txt, 11.8) + 22.0)
+    assert pill_x + pill_w <= 560.0, f"footer pill overlaps wing: {pill_x + pill_w:.1f}"
+    assert 26.0 + est_px(en_txt, 12.6) <= 650.0, "footer EN text too wide"
+    assert 26.0 + est_px(zh_txt, 13.6) <= 650.0, "footer ZH text too wide"
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="118" viewBox="0 0 680 118" fill="none">
   <defs>
-    <linearGradient id="{pid}bg" x1="0" y1="0" x2="880" y2="106" gradientUnits="userSpaceOnUse">{stops}</linearGradient>
-    <radialGradient id="{pid}g1" cx="760" cy="52" r="210" gradientUnits="userSpaceOnUse">
+    <linearGradient id="{pid}bg" x1="0" y1="0" x2="680" y2="118" gradientUnits="userSpaceOnUse">{stops}</linearGradient>
+    <radialGradient id="{pid}g1" cx="590" cy="56" r="185" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="{g1[0]}" stop-opacity="{g1[1]}"/>
       <stop offset="1" stop-color="{g1[0]}" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="{pid}g2" cx="120" cy="96" r="170" gradientUnits="userSpaceOnUse">
+    <radialGradient id="{pid}g2" cx="100" cy="108" r="155" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="{g2[0]}" stop-opacity="{g2[1]}"/>
       <stop offset="1" stop-color="{g2[0]}" stop-opacity="0"/>
     </radialGradient>
@@ -963,18 +971,18 @@ def render_footer_card(mode: str) -> str:
       <stop offset="0" stop-color="{w1}"/><stop offset="1" stop-color="{w2}"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="878" height="104" rx="20" fill="url(#{pid}bg)" stroke="{stroke}" stroke-width="1.35"/>
-  <rect x="1" y="1" width="878" height="104" rx="20" fill="url(#{pid}g1)"/>
-  <rect x="1" y="1" width="878" height="104" rx="20" fill="url(#{pid}g2)"/>
-  <g transform="translate(744, -6) scale(0.30)" opacity="{0.18 if dark else 0.14}">
+  <rect x="1" y="1" width="678" height="116" rx="20" fill="url(#{pid}bg)" stroke="{stroke}" stroke-width="1.35"/>
+  <rect x="1" y="1" width="678" height="116" rx="20" fill="url(#{pid}g1)"/>
+  <rect x="1" y="1" width="678" height="116" rx="20" fill="url(#{pid}g2)"/>
+  <g transform="translate(552, 0) scale(0.28)" opacity="{0.18 if dark else 0.14}">
     <path fill="url(#{pid}wg)" d="{WING_BODY}"/>
     <path fill="{core}" d="{WING_CORE}"/>
   </g>
-  <text x="30" y="34" fill="{title}" font-family="{FONT_STACK}" font-size="16" font-weight="700">Contact &amp; Feedback · 交流与反馈</text>
-  <rect x="342" y="17" width="184" height="22" rx="11" fill="{pill_bg}" fill-opacity="0.88" stroke="{pill_stroke}" stroke-width="1.1"/>
-  <text x="434" y="31.5" text-anchor="middle" fill="{pill_fg}" font-family="{FONT_STACK}" font-size="11" font-weight="600">一键导出脱敏诊断包优先</text>
-  <text x="30" y="61" fill="{en_fg}" font-family="{FONT_STACK}" font-size="11.5">For issues, include device model, OS/kernel build, version &amp; repro steps (attach diagnostic bundle for Menghua Tempo).</text>
-  <text x="30" y="83" fill="{zh_fg}" font-family="{FONT_STACK}" font-size="12.2">提 Issue 反馈请附机型与系统版本、模块与 App 版本及复现步骤（梦华萤律可在诊断页一键导出脱敏诊断包）。</text>
+  <text x="26" y="38" fill="{title_fg}" font-family="{FONT_STACK}" font-size="18" font-weight="700">{html.escape(title_txt)}</text>
+  <rect x="{pill_x:.1f}" y="20" width="{pill_w:.1f}" height="24" rx="12" fill="{pill_bg}" fill-opacity="0.88" stroke="{pill_stroke}" stroke-width="1.1"/>
+  <text x="{pill_x + pill_w / 2:.1f}" y="36" text-anchor="middle" fill="{pill_fg}" font-family="{FONT_STACK}" font-size="11.8" font-weight="600">{html.escape(pill_txt)}</text>
+  <text x="26" y="69" fill="{en_fg}" font-family="{FONT_STACK}" font-size="12.6">{html.escape(en_txt)}</text>
+  <text x="26" y="96" fill="{zh_fg}" font-family="{FONT_STACK}" font-size="13.6" font-weight="500">{html.escape(zh_txt)}</text>
 </svg>
 """
 

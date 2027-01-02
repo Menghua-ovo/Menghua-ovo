@@ -5,10 +5,10 @@
   </picture>
 
 <p>
-  <a href="https://github.com/Menghua-ovo/menghua-tempo/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/menghua-tempo?style=flat-square&logo=github&label=Menghua%20Tempo&color=0f9d8a&cacheSeconds=300" alt="Menghua Tempo Latest Release" /></a>
-  <a href="https://github.com/Menghua-ovo?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/Menghua-ovo?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=e3b341&cacheSeconds=300" alt="GitHub Stars" /></a>
-  <a href="https://www.coolapk.com/u/2890594"><img src="https://img.shields.io/badge/Coolapk-%40%E4%BD%BF%E4%B8%80%E9%A2%97%E5%BF%83%E5%85%8D%E4%BA%8E%E5%93%80%E4%BC%A4_-11ab60?style=flat-square" alt="Coolapk @使一颗心免于哀伤_" /></a>
-  <a href="https://qm.qq.com/q/8QIkbbEARG"><img src="https://img.shields.io/badge/Project%20MHT%20QQ-1139289736-12B7F5?style=flat-square&logo=qq&logoColor=white" alt="QQ Group: Project MHT (1139289736)" /></a>
+  <a href="https://github.com/Menghua-ovo/menghua-tempo/releases/latest"><img height="20" src="https://img.shields.io/github/v/release/Menghua-ovo/menghua-tempo?style=flat-square&logo=github&label=Menghua%20Tempo&color=0f9d8a&cacheSeconds=300" alt="Menghua Tempo Latest Release" /></a>
+  <a href="https://github.com/Menghua-ovo?tab=repositories&sort=stargazers"><img height="20" src="https://img.shields.io/github/stars/Menghua-ovo?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=e3b341&cacheSeconds=300" alt="GitHub Stars" /></a>
+  <a href="https://www.coolapk.com/u/2890594"><img height="20" src="https://img.shields.io/badge/Coolapk-%40%E4%BD%BF%E4%B8%80%E9%A2%97%E5%BF%83%E5%85%8D%E4%BA%8E%E5%93%80%E4%BC%A4_-11ab60?style=flat-square" alt="Coolapk @使一颗心免于哀伤_" /></a>
+  <a href="https://qm.qq.com/q/8QIkbbEARG"><img height="20" src="https://img.shields.io/badge/Project%20MHT%20QQ-1139289736-12B7F5?style=flat-square&logo=qq&logoColor=white" alt="QQ Group: Project MHT (1139289736)" /></a>
 </p>
 
 <p>
@@ -21,7 +21,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/section-featured-dark.svg" />
-    <img src="assets/section-featured-light.svg" height="32" alt="Featured Projects · 精选开源项目" />
+    <img src="assets/section-featured-light.svg" height="24" alt="Featured · 精选开源项目" />
   </picture>
 </p>
 </div>
@@ -29,7 +29,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/section-android-dark.svg" />
-    <img src="assets/section-android-light.svg" height="30" alt="Android Kernel &amp; Power · 欧加 / 一加底层与控充" />
+    <img src="assets/section-android-light.svg" height="24" alt="Android Kernel · 欧加与一加底层" />
   </picture>
 </p>
 
@@ -63,7 +63,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/section-utilities-dark.svg" />
-    <img src="assets/section-utilities-light.svg" height="30" alt="Tablet &amp; Desktop Utilities · 平板画质与桌面工具" />
+    <img src="assets/section-utilities-light.svg" height="24" alt="Tablet &amp; Desktop · 平板与桌面" />
   </picture>
 </p>
 
@@ -86,12 +86,7 @@
 </p>
 
 <details>
-<summary>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/section-archived-dark.svg" />
-    <img src="assets/section-archived-light.svg" height="26" align="absmiddle" alt="Archived &amp; Research Projects · 历史与研究归档 (3)" />
-  </picture>
-</summary>
+<summary><b>📦 Archived &amp; Research Projects · 历史与研究归档 (3)</b></summary>
 
 <br />
 
@@ -113,13 +108,9 @@
 
 <div align="center">
 <p>
-  <a href="https://www.coolapk.com/u/2890594"><img src="https://img.shields.io/badge/Coolapk-%40%E4%BD%BF%E4%B8%80%E9%A2%97%E5%BF%83%E5%85%8D%E4%BA%8E%E5%93%80%E4%BC%A4_-11ab60?style=flat-square" alt="Coolapk @使一颗心免于哀伤_" /></a>
-  <a href="https://qm.qq.com/q/8QIkbbEARG"><img src="https://img.shields.io/badge/Project%20MHT%20QQ-1139289736-12B7F5?style=flat-square&logo=qq&logoColor=white" alt="QQ Group: Project MHT (1139289736)" /></a>
-</p>
-<p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/tempo-eco-badge-dark.svg" />
-    <img src="assets/tempo-eco-badge-light.svg" height="28" alt="Menghua Tempo Ecosystem · 梦华萤律生态" />
+    <img src="assets/tempo-eco-badge-light.svg" height="26" alt="Menghua Tempo Ecosystem · 梦华萤律生态" />
   </picture>
 </p>
 </div>
