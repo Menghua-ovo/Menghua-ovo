@@ -8,7 +8,7 @@
   <a href="https://github.com/Menghua-ovo/menghua-tempo/releases/latest"><img height="20" src="https://img.shields.io/github/v/release/Menghua-ovo/menghua-tempo?style=flat-square&logo=github&label=Menghua%20Tempo&color=0f9d8a&cacheSeconds=300" alt="Menghua Tempo Latest Release" /></a>
   <a href="https://github.com/Menghua-ovo?tab=repositories&sort=stargazers"><img height="20" src="https://img.shields.io/github/stars/Menghua-ovo?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=e3b341&cacheSeconds=300" alt="GitHub Stars" /></a>
   <a href="https://www.coolapk.com/u/2890594"><img height="20" src="https://img.shields.io/badge/Coolapk-%40%E4%BD%BF%E4%B8%80%E9%A2%97%E5%BF%83%E5%85%8D%E4%BA%8E%E5%93%80%E4%BC%A4_-11ab60?style=flat-square" alt="Coolapk @使一颗心免于哀伤_" /></a>
-  <a href="https://qm.qq.com/q/8QIkbbEARG"><img height="20" src="https://img.shields.io/badge/Project%20MHT%20QQ-1139289736-12B7F5?style=flat-square&logo=qq&logoColor=white" alt="QQ Group: Project MHT (1139289736)" /></a>
+  <a href="https://qm.qq.com/q/8QIkbbEARG"><img height="20" src="https://img.shields.io/badge/QQ%20Community%20(Project%20MHT)-1139289736-12B7F5?style=flat-square&logo=qq&logoColor=white" alt="QQ Community: 梦华萤律 · 玩机开源交流群 / Project MHT (1139289736)" /></a>
 </p>
 
 <p>
