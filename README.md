@@ -36,18 +36,122 @@ Independent Android low-level developer & Windows utility maker focused on OPLUS
 
 ### Android Kernel & Power (OnePlus / OPLUS)
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**menghua-tempo**](https://github.com/Menghua-ovo/menghua-tempo)<br /><a href="https://github.com/Menghua-ovo/menghua-tempo/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/menghua-tempo?style=flat-square&label=&color=0f9d8a&cacheSeconds=300" alt="Release" /></a> <a href="https://github.com/Menghua-ovo/menghua-tempo/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/menghua-tempo/total?style=flat-square&label=Downloads&color=2ea44f&cacheSeconds=300" alt="Downloads" /></a> | All-in-one charging & system tuning module for OPLUS/OnePlus with 5-KMI `cvchg.ko`, pure-std Rust daemon, 5+20 WebUI & companion App (tailored for Ace 5 Pro; recommended daily driver) / 梦华萤律：欧加系恒压控充与系统调校主力模块（一加 Ace 5 Pro 深度定制，日常装这一个就够） | `Rust` `C (Kernel)` `Java` `WebUI` |
-| [**ace5pro-dtbo-tweaker**](https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker)<br /><a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/ace5pro-dtbo-tweaker?style=flat-square&label=&color=3b82f6&cacheSeconds=300" alt="Release" /></a> <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/ace5pro-dtbo-tweaker/total?style=flat-square&label=Downloads&color=2ea44f&cacheSeconds=300" alt="Downloads" /></a> | Offline on-device DTBO unlocker for Ace 5 Pro: 5A PPS, 7A UFCS, and dual-mode refresh-rate OC (ADFR ≤144 Hz / AD296 up to 218 Hz; advanced, optional) / 萤律 DTBO：一加 Ace 5 Pro 离线硬件破限工坊（进阶非必装，刷后严禁回锁 BL） | `Android` `DTBO` `Python` `Shell` |
-| [**ace5pro-lz4kds-zram**](https://github.com/Menghua-ovo/ace5pro-lz4kds-zram)<br /><a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/ace5pro-lz4kds-zram?style=flat-square&label=&color=3b82f6&cacheSeconds=300" alt="Release" /></a> <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/ace5pro-lz4kds-zram/total?style=flat-square&label=Downloads&color=2ea44f&cacheSeconds=300" alt="Downloads" /></a> | Standalone pure-source KernelSU preinit LZ4KDS + SDDC ZRAM module for Ace 5 Pro (ColorOS 15–17 auto-routing; mutually exclusive with Menghua Tempo built-in) / Ace 5 Pro 独立纯开源 LZ4KDS 内存压缩模块（与梦华萤律内置方案二选一） | `C (Kernel)` `KernelSU` `Shell` `CI` |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="24%">Project</th>
+      <th align="left" width="54%">Description</th>
+      <th align="left" width="22%">Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="middle">
+        <a href="https://github.com/Menghua-ovo/menghua-tempo"><strong>menghua-tempo</strong></a><br />
+        <a href="https://github.com/Menghua-ovo/menghua-tempo/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/menghua-tempo?style=flat-square&label=&color=0f9d8a&cacheSeconds=300" alt="Release" /></a>
+        <a href="https://github.com/Menghua-ovo/menghua-tempo/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/menghua-tempo/total?style=flat-square&label=Downloads&color=2ea44f&cacheSeconds=300" alt="Downloads" /></a>
+      </td>
+      <td valign="middle">
+        All-in-one charging &amp; system tuning module for OPLUS/OnePlus with 5-KMI <code>cvchg.ko</code>, pure-std Rust daemon, 5+20 WebUI &amp; companion App (tailored for Ace 5 Pro; recommended daily driver)<br />
+        梦华萤律：欧加系恒压控充与系统调校主力模块（一加 Ace 5 Pro 深度定制，日常装这一个就够）
+      </td>
+      <td valign="middle">
+        <img src="https://img.shields.io/badge/Rust-24292f?style=flat-square&logo=rust&logoColor=F74C00" alt="Rust" />
+        <img src="https://img.shields.io/badge/C%20(Kernel)-24292f?style=flat-square&logo=linux&logoColor=FCC624" alt="C (Kernel)" />
+        <img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+        <img src="https://img.shields.io/badge/WebUI-24292f?style=flat-square&logo=html5&logoColor=E34F26" alt="WebUI" />
+      </td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td valign="middle">
+        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker"><strong>ace5pro-dtbo-tweaker</strong></a><br />
+        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/ace5pro-dtbo-tweaker?style=flat-square&label=&color=3b82f6&cacheSeconds=300" alt="Release" /></a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-dtbo-tweaker/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/ace5pro-dtbo-tweaker/total?style=flat-square&label=Downloads&color=2ea44f&cacheSeconds=300" alt="Downloads" /></a>
+      </td>
+      <td valign="middle">
+        Offline on-device DTBO unlocker for Ace 5 Pro: 5A PPS, 7A UFCS, and dual-mode refresh-rate OC (ADFR ≤144 Hz / AD296 up to 218 Hz; advanced, optional)<br />
+        萤律 DTBO：一加 Ace 5 Pro 离线硬件破限工坊（进阶非必装，刷后严禁回锁 BL）
+      </td>
+      <td valign="middle">
+        <img src="https://img.shields.io/badge/Android-24292f?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" />
+        <img src="https://img.shields.io/badge/DTBO-24292f?style=flat-square&logo=qualcomm&logoColor=3253DC" alt="DTBO" />
+        <img src="https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+        <img src="https://img.shields.io/badge/Shell-24292f?style=flat-square&logo=gnubash&logoColor=4EAA25" alt="Shell" />
+      </td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td valign="middle">
+        <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram"><strong>ace5pro-lz4kds-zram</strong></a><br />
+        <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/ace5pro-lz4kds-zram?style=flat-square&label=&color=3b82f6&cacheSeconds=300" alt="Release" /></a>
+        <a href="https://github.com/Menghua-ovo/ace5pro-lz4kds-zram/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/ace5pro-lz4kds-zram/total?style=flat-square&label=Downloads&color=2ea44f&cacheSeconds=300" alt="Downloads" /></a>
+      </td>
+      <td valign="middle">
+        Standalone pure-source KernelSU preinit LZ4KDS + SDDC ZRAM module for Ace 5 Pro (ColorOS 15–17 auto-routing; mutually exclusive with Menghua Tempo built-in)<br />
+        Ace 5 Pro 独立纯开源 LZ4KDS 内存压缩模块（与梦华萤律内置方案二选一）
+      </td>
+      <td valign="middle">
+        <img src="https://img.shields.io/badge/C%20(Kernel)-24292f?style=flat-square&logo=linux&logoColor=FCC624" alt="C (Kernel)" />
+        <img src="https://img.shields.io/badge/KernelSU-24292f?style=flat-square&logo=gnu&logoColor=0f9d8a" alt="KernelSU" />
+        <img src="https://img.shields.io/badge/Shell-24292f?style=flat-square&logo=gnubash&logoColor=4EAA25" alt="Shell" />
+        <img src="https://img.shields.io/badge/CI-24292f?style=flat-square&logo=githubactions&logoColor=2088FF" alt="CI" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ### Tablet & Desktop Utilities
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**tb710fu-magicos10-gpp-enhance**](https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance)<br /><a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/tb710fu-magicos10-gpp-enhance?style=flat-square&label=&color=3b82f6&cacheSeconds=300" alt="Release" /></a> <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/tb710fu-magicos10-gpp-enhance/total?style=flat-square&label=Downloads&color=2ea44f&cacheSeconds=300" alt="Downloads" /></a> | Systemless Qualcomm G-FRC frame interpolation, GLES 3.2 SGSR upscaling, FP32 HDR & dual-path video VPP enhancement for Lenovo Xiaoxin Pad Pro GT (TB710FU / MagicOS 10) / 联想小新平板 Pro GT 原生超分、插帧与 HDR/VPP 增强模块 | `C / NDK` `GLES` `Java` `KernelSU` |
-| [**lol-blue-essence-shop**](https://github.com/Menghua-ovo/lol-blue-essence-shop)<br /><a href="https://github.com/Menghua-ovo/lol-blue-essence-shop/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/lol-blue-essence-shop?style=flat-square&label=&color=3b82f6&cacheSeconds=300" alt="Release" /></a> <a href="https://github.com/Menghua-ovo/lol-blue-essence-shop/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/lol-blue-essence-shop/total?style=flat-square&label=Downloads&color=2ea44f&cacheSeconds=300" alt="Downloads" /></a> | Portable Windows desktop helper for League of Legends CN Blue Essence Emporium batch shopping & loot-box opening via Daojucity + LCU / 英雄联盟国服蓝色精粹商店批量购买与盲盒一键开箱工具 | `Python` `PySide6` `LCU API` `Windows` |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="24%">Project</th>
+      <th align="left" width="54%">Description</th>
+      <th align="left" width="22%">Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="middle">
+        <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance"><strong>tb710fu-magicos10-gpp-enhance</strong></a><br />
+        <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/tb710fu-magicos10-gpp-enhance?style=flat-square&label=&color=3b82f6&cacheSeconds=300" alt="Release" /></a>
+        <a href="https://github.com/Menghua-ovo/tb710fu-magicos10-gpp-enhance/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/tb710fu-magicos10-gpp-enhance/total?style=flat-square&label=Downloads&color=2ea44f&cacheSeconds=300" alt="Downloads" /></a>
+      </td>
+      <td valign="middle">
+        Systemless Qualcomm G-FRC frame interpolation, GLES 3.2 SGSR upscaling, FP32 HDR &amp; dual-path video VPP enhancement for Lenovo Xiaoxin Pad Pro GT (TB710FU / MagicOS 10)<br />
+        联想小新平板 Pro GT 原生超分、插帧与 HDR/VPP 增强模块
+      </td>
+      <td valign="middle">
+        <img src="https://img.shields.io/badge/C%20%2F%20NDK-24292f?style=flat-square&logo=c&logoColor=A8B9CC" alt="C / NDK" />
+        <img src="https://img.shields.io/badge/GLES-24292f?style=flat-square&logo=opengl&logoColor=5586A4" alt="GLES" />
+        <img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+        <img src="https://img.shields.io/badge/KernelSU-24292f?style=flat-square&logo=gnu&logoColor=0f9d8a" alt="KernelSU" />
+      </td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td valign="middle">
+        <a href="https://github.com/Menghua-ovo/lol-blue-essence-shop"><strong>lol-blue-essence-shop</strong></a><br />
+        <a href="https://github.com/Menghua-ovo/lol-blue-essence-shop/releases/latest"><img src="https://img.shields.io/github/v/release/Menghua-ovo/lol-blue-essence-shop?style=flat-square&label=&color=3b82f6&cacheSeconds=300" alt="Release" /></a>
+        <a href="https://github.com/Menghua-ovo/lol-blue-essence-shop/releases"><img src="https://img.shields.io/github/downloads/Menghua-ovo/lol-blue-essence-shop/total?style=flat-square&label=Downloads&color=2ea44f&cacheSeconds=300" alt="Downloads" /></a>
+      </td>
+      <td valign="middle">
+        Portable Windows desktop helper for League of Legends CN Blue Essence Emporium batch shopping &amp; loot-box opening via Daojucity + LCU<br />
+        英雄联盟国服蓝色精粹商店批量购买与盲盒一键开箱工具
+      </td>
+      <td valign="middle">
+        <img src="https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+        <img src="https://img.shields.io/badge/PySide6-24292f?style=flat-square&logo=qt&logoColor=41CD52" alt="PySide6" />
+        <img src="https://img.shields.io/badge/LCU%20API-24292f?style=flat-square&logo=riotgames&logoColor=EB0029" alt="LCU API" />
+        <img src="https://img.shields.io/badge/Windows-24292f?style=flat-square&logo=windowsterminal&logoColor=4D90FE" alt="Windows" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <details>
 <summary><b>Archived & Research Projects (3)</b></summary>
